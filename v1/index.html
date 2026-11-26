@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lucky Creative Arts — You Dream, We Create (v1 Dark Studio)</title>
+  <meta name="description" content="Lucky Creative Arts is a 360-degree creative production, advertising, branding, rural &amp; urban marketing, and communication agency. You Dream, We Create.">
+  <meta name="theme-color" content="#0A0A0C">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="site-logo" href="#top" aria-label="Lucky Creative Arts — Home">
+        <svg class="brand-mark" width="38" height="38" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="url(#lca-grad)" />
+          <path d="M12 10V28H22" stroke="#0A0A0C" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M21 12L29 28M29 12L21 28" stroke="#0A0A0C" stroke-width="2.6" stroke-linecap="round" opacity="0.22" />
+          <circle cx="28" cy="12" r="3.5" fill="#0A0A0C" />
+          <defs>
+            <linearGradient id="lca-grad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#F5A623" />
+              <stop offset="1" stop-color="#FF4D38" />
+            </linearGradient>
+          </defs>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Lucky Creative Arts</span>
+          <span class="brand-tagline">You Dream, We Create</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg class="menu-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#work">Showcase</a></li>
+          <li><a href="#why-us">Why Us</a></li>
+          <li><a href="#faq">FAQs</a></li>
+          <li><a class="nav-cta" href="#contact">Start a Project</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="top" aria-labelledby="hero-heading">
+      <div class="hero-media">
+        <img
+          src="../assets/images/hero-studio.jpg"
+          alt="Commercial film production shoot on a dramatic soundstage with cinema camera and golden rim lighting"
+          fetchpriority="high"
+          width="1920"
+          height="1080"
+        >
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-badge reveal-fast" style="--d: 0ms">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>360° Creative Production &amp; Communication Agency</span>
+        </div>
+
+        <h1 id="hero-heading" class="hero-title">
+          <span class="line reveal-fast" style="--d: 60ms">You Dream,</span>
+          <span class="line reveal-fast" style="--d: 120ms">We <em class="serif-accent">Create.</em></span>
+        </h1>
+
+        <p class="hero-lead reveal-fast" style="--d: 180ms">
+          From ad films, branding, and digital campaigns to rural agri-tech activations and pan-India field execution — we bring ideas, people, and execution together under one roof.
+        </p>
+
+        <div class="hero-actions reveal-fast" style="--d: 240ms">
+          <a href="#services" class="btn btn-primary">
+            <span>Explore 10 Services</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14"></path>
+              <path d="m12 5 7 7-7 7"></path>
+            </svg>
+          </a>
+          <a href="#contact" class="btn btn-ghost">Discuss Your Campaign</a>
+        </div>
+
+        <dl class="hero-metrics reveal-fast" style="--d: 300ms">
+          <div class="metric-item">
+            <dt>Integrated Verticals</dt>
+            <dd>10+</dd>
+          </div>
+          <div class="metric-item">
+            <dt>Market Reach</dt>
+            <dd>Urban &amp; Rural</dd>
+          </div>
+          <div class="metric-item">
+            <dt>Execution Model</dt>
+            <dd>End-to-End</dd>
+          </div>
+          <div class="metric-item">
+            <dt>Agency Focus</dt>
+            <dd>360° Impact</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="ticker-band" aria-label="Agency capabilities ticker">
+      <div class="ticker-controls">
+        <button type="button" id="ticker-toggle" class="ticker-pause-btn">
+          <span class="pause-label">Pause</span>
+          <span class="play-label" hidden>Play</span>
+        </button>
+      </div>
+      <div class="ticker-viewport">
+        <div class="ticker-track" id="ticker-track">
+          <span>AD FILMS &amp; DOCUMENTARIES</span>
+          <span class="sep" aria-hidden="true">◆</span>
+          <span>RURAL &amp; AGRI MARKETING</span>
+          <span class="sep" aria-hidden="true">◆</span>
+          <span>FMCG BRAND ACTIVATION</span>
+          <span class="sep" aria-hidden="true">◆</span>
+          <span>360° MEDIA PLANNING</span>
+          <span class="sep" aria-hidden="true">◆</span>
+          <span>DIGITAL &amp; INFLUENCER CAMPAIGNS</span>
+          <span class="sep" aria-hidden="true">◆</span>
+          <span>OUTDOOR &amp; TRANSIT BRANDING</span>
+          <span class="sep" aria-hidden="true">◆</span>
+          <span>EVENTS &amp; EXHIBITIONS</span>
+          <span class="sep" aria-hidden="true">◆</span>
+          <span>IEC &amp; BCC OUTREACH</span>
+          <span class="sep" aria-hidden="true">◆</span>
+          <span aria-hidden="true">AD FILMS &amp; DOCUMENTARIES</span>
+          <span class="sep" aria-hidden="true">◆</span>
+          <span aria-hidden="true">RURAL &amp; AGRI MARKETING</span>
+          <span class="sep" aria-hidden="true">◆</span>
+          <span aria-hidden="true">FMCG BRAND ACTIVATION</span>
+          <span class="sep" aria-hidden="true">◆</span>
+          <span aria-hidden="true">360° MEDIA PLANNING</span>
+          <span class="sep" aria-hidden="true">◆</span>
+          <span aria-hidden="true">DIGITAL &amp; INFLUENCER CAMPAIGNS</span>
+          <span class="sep" aria-hidden="true">◆</span>
+          <span aria-hidden="true">OUTDOOR &amp; TRANSIT BRANDING</span>
+          <span class="sep" aria-hidden="true">◆</span>
+          <span aria-hidden="true">EVENTS &amp; EXHIBITIONS</span>
+          <span class="sep" aria-hidden="true">◆</span>
+          <span aria-hidden="true">IEC &amp; BCC OUTREACH</span>
+          <span class="sep" aria-hidden="true">◆</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about-section" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div class="about-intro scroll-reveal">
+          <p class="eyebrow">About Us</p>
+          <h2 id="about-heading" class="section-title">
+            Every step from <em class="serif-accent">concept</em> to ground reality under one roof.
+          </h2>
+          <p class="body-lg">
+            We are <strong>Lucky Creative Arts</strong>, a creative production and communication agency passionate about bringing ideas to life. We help brands tell their stories, reach the right people, and build stronger connections through films, advertising, and marketing campaigns.
+          </p>
+          <p class="body-md">
+            From concept and production to branding, digital marketing, and on-ground activities, we handle every step under one roof. Whether it's a film, a village-level campaign, a product launch, or a large-scale brand promotion, we bring the right ideas, people, and execution together to make it happen.
+          </p>
+          <div class="about-tags" aria-label="Core domains">
+            <span>Video &amp; Audio Production</span>
+            <span>Rural &amp; Urban Marketing</span>
+            <span>Agri-Tech Promotions</span>
+            <span>FMCG Campaigns</span>
+            <span>Vehicle &amp; Outdoor Branding</span>
+            <span>Events &amp; Exhibitions</span>
+            <span>Media Planning</span>
+          </div>
+        </div>
+
+        <div class="about-visual scroll-reveal">
+          <figure class="studio-frame">
+            <img
+              src="../assets/images/digital-influencer.jpg"
+              alt="Lucky Creative Arts production team filming and color-grading a brand campaign in the studio"
+              loading="lazy"
+              width="1200"
+              height="675"
+            >
+            <figcaption>
+              <span class="cap-tag">Production + Strategy</span>
+              <span class="cap-title">Built for Businesses, Startups, FMCG, NGOs &amp; Government</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section services-section" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <div>
+            <p class="eyebrow">Our Services</p>
+            <h2 id="services-heading" class="section-title">
+              Ten specialized verticals. <em class="serif-accent">One</em> unified agency.
+            </h2>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter services by category">
+            <button type="button" class="filter-chip is-active" data-filter="all">All (10)</button>
+            <button type="button" class="filter-chip" data-filter="field">Rural &amp; Field</button>
+            <button type="button" class="filter-chip" data-filter="media">Media &amp; Digital</button>
+            <button type="button" class="filter-chip" data-filter="studio">Production &amp; Brand</button>
+          </div>
+        </div>
+
+        <div class="services-grid" id="services-grid">
+          <article class="service-card scroll-reveal" data-category="field">
+            <div class="service-top">
+              <span class="service-num">01</span>
+              <span class="service-cat">Rural &amp; Field</span>
+            </div>
+            <h3>Rural &amp; Agri Marketing</h3>
+            <p>The real market often begins beyond the city limits. We take brands into rural India through agri-tech marketing, farmer engagement, mandi campaigns, village promotions, and field activities that bring products closer to farming communities.</p>
+          </article>
+
+          <article class="service-card scroll-reveal" data-category="field">
+            <div class="service-top">
+              <span class="service-num">02</span>
+              <span class="service-cat">Activation</span>
+            </div>
+            <h3>FMCG &amp; Urban-Rural Brand Activation</h3>
+            <p>A product gets noticed when people experience it. From product sampling and FMCG promotions to mall activations, retail campaigns, and consumer engagement, we create brand experiences that turn attention into action.</p>
+          </article>
+
+          <article class="service-card scroll-reveal" data-category="media">
+            <div class="service-top">
+              <span class="service-num">03</span>
+              <span class="service-cat">Strategy</span>
+            </div>
+            <h3>360 Degree Marketing &amp; Sales Solutions</h3>
+            <p>One brand. Every direction. One clear goal. We bring marketing, sales planning, market development, promotions, and customer engagement together to help businesses grow their reach and strengthen their market presence.</p>
+          </article>
+
+          <article class="service-card scroll-reveal" data-category="media">
+            <div class="service-top">
+              <span class="service-num">04</span>
+              <span class="service-cat">Media</span>
+            </div>
+            <h3>Media Planning &amp; Advertising</h3>
+            <p>Every message deserves the right audience. We plan and execute advertising campaigns across television, satellite and cable TV, radio, newspapers, and print media, making every media placement count.</p>
+          </article>
+
+          <article class="service-card scroll-reveal" data-category="media">
+            <div class="service-top">
+              <span class="service-num">05</span>
+              <span class="service-cat">Digital</span>
+            </div>
+            <h3>Digital Marketing &amp; Influencer Campaigns</h3>
+            <p>Where attention goes, brands should follow. From social media marketing, SEO, and digital advertising to influencer collaborations, celebrity promotions, and OTT campaigns, we make brands part of the digital conversation.</p>
+          </article>
+
+          <article class="service-card scroll-reveal" data-category="studio">
+            <div class="service-top">
+              <span class="service-num">06</span>
+              <span class="service-cat">Production</span>
+            </div>
+            <h3>Film, Video &amp; Audio Production</h3>
+            <p>A good story doesn't just get watched; it gets remembered. We turn ideas into ad films, corporate videos, documentaries, and promotional content through creative conceptualisation, scripting, filming, and post-production.</p>
+          </article>
+
+          <article class="service-card scroll-reveal" data-category="studio">
+            <div class="service-top">
+              <span class="service-num">07</span>
+              <span class="service-cat">Identity</span>
+            </div>
+            <h3>Branding, Design &amp; Printing Solutions</h3>
+            <p>Before a brand speaks, its identity makes the first impression. From logo design and brand identity to creative campaigns, multilingual translation, brochures, catalogues, posters, banners, and printing, we make every visual count.</p>
+          </article>
+
+          <article class="service-card scroll-reveal" data-category="field">
+            <div class="service-top">
+              <span class="service-num">08</span>
+              <span class="service-cat">Outdoor</span>
+            </div>
+            <h3>Outdoor, Transit &amp; Retail Branding</h3>
+            <p>Why stay on screens when the whole city can be your canvas? We bring brands to streets and marketplaces through hoardings, wall paintings, auto-rickshaw and vehicle branding, shop boards, and retail displays.</p>
+          </article>
+
+          <article class="service-card scroll-reveal" data-category="field">
+            <div class="service-top">
+              <span class="service-num">09</span>
+              <span class="service-cat">Experiential</span>
+            </div>
+            <h3>Events, Exhibitions &amp; Field Promotions</h3>
+            <p>The best connections often happen face to face. From fairs, jatras, exhibitions, and sports events to product launches, stall fabrication, farmer meets, and field promotions, we take brands where people come together.</p>
+          </article>
+
+          <article class="service-card scroll-reveal" data-category="media">
+            <div class="service-top">
+              <span class="service-num">10</span>
+              <span class="service-cat">Outreach</span>
+            </div>
+            <h3>Communication, Research &amp; Outreach Solutions</h3>
+            <p>Every effective campaign begins with understanding its audience. We develop IEC and BCC campaigns, conduct market research and consumer surveys, support field studies, and manage app registrations and customer onboarding to connect organisations with communities.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="section showcase-section" aria-labelledby="work-heading">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <div>
+            <p class="eyebrow">Campaign Craft</p>
+            <h2 id="work-heading" class="section-title">
+              Where <em class="serif-accent">cinema</em> meets the street.
+            </h2>
+          </div>
+          <p class="section-sub">
+            A look across our production soundstages, rural van activations, mall launches, transit media, and exhibition pavilions.
+          </p>
+        </div>
+
+        <div class="showcase-grid">
+          <article class="work-card work-card--wide scroll-reveal">
+            <img src="../assets/images/rural-agri.jpg" alt="Branded LED van engaging farmers in golden rural fields" loading="lazy" width="1280" height="720">
+            <div class="work-overlay">
+              <span class="work-tag">Rural &amp; Agri-Tech</span>
+              <h3>Mandi Campaigns &amp; Farmer Outreach</h3>
+              <p>Village-level demonstrations, mobile LED vans, and community engagement across heartland markets.</p>
+            </div>
+          </article>
+
+          <article class="work-card scroll-reveal">
+            <img src="../assets/images/brand-activation.jpg" alt="High-energy FMCG brand activation booth inside a contemporary mall" loading="lazy" width="1280" height="720">
+            <div class="work-overlay">
+              <span class="work-tag">FMCG Activation</span>
+              <h3>Mall &amp; Retail Consumer Experiences</h3>
+              <p>Interactive product sampling and live retail engagement built to convert footfall into action.</p>
+            </div>
+          </article>
+
+          <article class="work-card scroll-reveal">
+            <img src="../assets/images/outdoor-transit.jpg" alt="Illuminated outdoor hoarding and transit bus branding at dusk" loading="lazy" width="1280" height="720">
+            <div class="work-overlay">
+              <span class="work-tag">Outdoor &amp; Transit</span>
+              <h3>Citywide Hoardings &amp; Fleet Wraps</h3>
+              <p>High-visibility billboards, auto-rickshaw wraps, wall paintings, and shop-front branding.</p>
+            </div>
+          </article>
+
+          <article class="work-card work-card--wide scroll-reveal">
+            <img src="../assets/images/events-exhibitions.jpg" alt="Custom fabricated exhibition pavilion with warm architectural lighting" loading="lazy" width="1280" height="720">
+            <div class="work-overlay">
+              <span class="work-tag">Events &amp; Exhibitions</span>
+              <h3>Trade Expos, Jatras &amp; Stall Fabrication</h3>
+              <p>Turnkey architectural booths, product launches, sports sponsorships, and regional fairs.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="why-us" class="section why-section" aria-labelledby="why-heading">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <div>
+            <p class="eyebrow">Why Choose Us</p>
+            <h2 id="why-heading" class="section-title">
+              Built for <em class="serif-accent">real-world</em> ground execution.
+            </h2>
+          </div>
+          <p class="section-sub">
+            Ten principles that keep every film, media buy, and field activation accountable to your brand outcomes.
+          </p>
+        </div>
+
+        <ol class="pillars-grid">
+          <li class="pillar-card scroll-reveal">
+            <span class="pillar-index">01</span>
+            <h3>Ideas That Work</h3>
+            <p>Creative ideas matter when they solve a brand's communication or marketing needs. We focus on concepts that are practical, relevant, and ready for execution.</p>
+          </li>
+          <li class="pillar-card scroll-reveal">
+            <span class="pillar-index">02</span>
+            <h3>Understanding the Market</h3>
+            <p>Every market behaves differently. We consider local audiences, buying habits, competition, and regional preferences before planning a campaign.</p>
+          </li>
+          <li class="pillar-card scroll-reveal">
+            <span class="pillar-index">03</span>
+            <h3>Multiple Services, One Agency</h3>
+            <p>From films and branding to digital marketing, media buying, and field promotions, clients can manage multiple marketing requirements through one team.</p>
+          </li>
+          <li class="pillar-card scroll-reveal">
+            <span class="pillar-index">04</span>
+            <h3>Right Reach, Right Audience</h3>
+            <p>A campaign is only useful when it reaches the people it is meant for. We plan activities around target audiences, locations, and suitable communication channels.</p>
+          </li>
+          <li class="pillar-card scroll-reveal">
+            <span class="pillar-index">05</span>
+            <h3>Budget-Conscious Planning</h3>
+            <p>Every marketing investment needs a purpose. We select suitable media, resources, and campaign activities to make the best use of available budgets.</p>
+          </li>
+          <li class="pillar-card scroll-reveal">
+            <span class="pillar-index">06</span>
+            <h3>Planning Meets Ground Reality</h3>
+            <p>A campaign must work beyond the presentation. We consider local conditions, permissions, logistics, people, and execution challenges before taking ideas to the field.</p>
+          </li>
+          <li class="pillar-card scroll-reveal">
+            <span class="pillar-index">07</span>
+            <h3>Consistency Across Channels</h3>
+            <p>From an advertisement to a shop board or a field campaign, every brand interaction should feel connected. We keep communication and branding aligned across platforms.</p>
+          </li>
+          <li class="pillar-card scroll-reveal">
+            <span class="pillar-index">08</span>
+            <h3>Clear Coordination &amp; Accountability</h3>
+            <p>Defined responsibilities, regular updates, and direct communication help clients stay informed and projects stay organised.</p>
+          </li>
+          <li class="pillar-card scroll-reveal">
+            <span class="pillar-index">09</span>
+            <h3>Quality &amp; Timely Delivery</h3>
+            <p>Creative standards and deadlines both matter. We maintain quality checks and follow planned timelines across production, marketing, and campaign execution.</p>
+          </li>
+          <li class="pillar-card scroll-reveal">
+            <span class="pillar-index">10</span>
+            <h3>Focus on Campaign Outcomes</h3>
+            <p>Reach, engagement, awareness, and sales all serve different purposes. We align campaign activities with the brand's actual objectives and review their performance.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="faq" class="section faq-section" aria-labelledby="faq-heading">
+      <div class="container faq-container">
+        <div class="faq-header scroll-reveal">
+          <div>
+            <p class="eyebrow">FAQs</p>
+            <h2 id="faq-heading" class="section-title">
+              Questions <em class="serif-accent">answered</em> clearly.
+            </h2>
+          </div>
+          <button
+            type="button"
+            class="btn btn-outline faq-toggle-all"
+            commandfor="faq-accordion"
+            command="--toggle-all"
+            aria-expanded="false"
+          >
+            <span class="expand">Expand all</span>
+            <span class="collapse">Collapse all</span>
+          </button>
+        </div>
+
+        <div class="accordion" id="faq-accordion">
+          <details open>
+            <summary>1. What is Lucky Creative Arts, and what services does it offer?</summary>
+            <div class="faq-body">
+              <p>Lucky Creative Arts is a creative production, marketing, and communication agency offering solutions across films, branding, advertising, and rural and urban marketing.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>2. What makes Lucky Creative Arts different from other creative agencies?</summary>
+            <div class="faq-body">
+              <p>Our combination of creative production, media planning, and on-ground marketing allows clients to manage multiple campaign needs under one roof.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>3. What types of video production services do you offer?</summary>
+            <div class="faq-body">
+              <p>We produce ad films, corporate videos, documentaries, promotional films, and other audio-visual content.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>4. Which industries do you work with?</summary>
+            <div class="faq-body">
+              <p>We work with businesses, startups, government organisations, NGOs, FMCG brands, and companies across various sectors.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>5. Do you provide customised marketing and advertising solutions?</summary>
+            <div class="faq-body">
+              <p>Yes, every campaign is planned around the client's objectives, target audience, market requirements, and budget.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>6. Do you handle both rural and urban marketing campaigns?</summary>
+            <div class="faq-body">
+              <p>Yes, our services cover village-level promotions, agri marketing, mandi campaigns, retail activations, and urban brand promotions.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>7. Can you manage an entire campaign from planning to execution?</summary>
+            <div class="faq-body">
+              <p>Yes, we handle campaign conceptualisation, creative development, media planning, production, and on-ground execution.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>8. Do you provide digital marketing and traditional advertising services?</summary>
+            <div class="faq-body">
+              <p>Yes, our services include social media marketing, digital advertising, TV, radio, newspaper, and outdoor advertising.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>9. Do you work on government and social awareness campaigns?</summary>
+            <div class="faq-body">
+              <p>Yes, we undertake communication projects including IEC and BCC campaigns, public awareness activities, and community outreach.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>10. Where can we view your previous work and discuss a project?</summary>
+            <div class="faq-body">
+              <p>You can explore our portfolio through our website and contact our team to discuss your requirements and project ideas.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div class="contact-info scroll-reveal">
+          <p class="eyebrow">Start a Conversation</p>
+          <h2 id="contact-heading" class="section-title">
+            Let's bring your next <em class="serif-accent">campaign</em> to life.
+          </h2>
+          <p class="body-lg">
+            Whether you need an ad film, a multi-state rural activation, an IEC/BCC outreach program, or a 360° brand launch — share your brief and our team will respond with a tailored plan.
+          </p>
+
+          <div class="social-block">
+            <h3 class="social-heading">Connect with Lucky Creative Arts</h3>
+            <ul class="social-links">
+              <li><a href="https://youtube.com/@luckycreativearts1?si=ahvsuvGjvzwmm_R2" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+              <li><a href="https://www.instagram.com/luckycreativearts_?jplx=MWxxanJkeGJ1ODZ4MA==" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+              <li><a href="https://www.facebook.com/share/1AJqQ3yVms/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+              <li><a href="https://www.linkedin.com/company/lucky-creative-arts/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <form id="brief-form" class="brief-form scroll-reveal" action="#contact" method="POST" aria-labelledby="form-heading" novalidate>
+          <h3 id="form-heading" class="form-title">Project Brief</h3>
+
+          <div class="field">
+            <label for="full-name">Full name <span class="req" aria-hidden="true">*</span></label>
+            <input type="text" id="full-name" name="full_name" autocomplete="name" required enterkeyhint="next" aria-describedby="err-full-name">
+            <span id="err-full-name" class="field-error" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="email">Work email <span class="req" aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false" required enterkeyhint="next" aria-describedby="err-email">
+            <span id="err-email" class="field-error" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="phone">Phone number</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" enterkeyhint="next">
+          </div>
+
+          <div class="field">
+            <label for="service-select">Primary service interest <span class="req" aria-hidden="true">*</span></label>
+            <select id="service-select" name="service" required aria-describedby="err-service">
+              <option value="">Select a service...</option>
+              <option value="Rural &amp; Agri Marketing">1. Rural &amp; Agri Marketing</option>
+              <option value="FMCG &amp; Urban-Rural Brand Activation">2. FMCG &amp; Urban-Rural Brand Activation</option>
+              <option value="360 Degree Marketing &amp; Sales Solutions">3. 360 Degree Marketing &amp; Sales Solutions</option>
+              <option value="Media Planning &amp; Advertising">4. Media Planning &amp; Advertising</option>
+              <option value="Digital Marketing &amp; Influencer Campaigns">5. Digital Marketing &amp; Influencer Campaigns</option>
+              <option value="Film, Video &amp; Audio Production">6. Film, Video &amp; Audio Production</option>
+              <option value="Branding, Design &amp; Printing Solutions">7. Branding, Design &amp; Printing Solutions</option>
+              <option value="Outdoor, Transit &amp; Retail Branding">8. Outdoor, Transit &amp; Retail Branding</option>
+              <option value="Events, Exhibitions &amp; Field Promotions">9. Events, Exhibitions &amp; Field Promotions</option>
+              <option value="Communication, Research &amp; Outreach Solutions">10. Communication, Research &amp; Outreach Solutions</option>
+            </select>
+            <span id="err-service" class="field-error" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="message">Campaign details &amp; timeline <span class="req" aria-hidden="true">*</span></label>
+            <textarea id="message" name="message" rows="4" required minlength="10" enterkeyhint="done" aria-describedby="err-message"></textarea>
+            <span id="err-message" class="field-error" aria-live="polite"></span>
+          </div>
+
+          <button type="submit" id="submit-btn" class="btn btn-primary btn-full">Send Project Brief</button>
+          <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name">Lucky Creative Arts</span>
+        <p class="footer-tagline">You Dream, We Create — Creative Production, Media Planning &amp; 360° Marketing.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#work">Showcase</a>
+        <a href="#why-us">Why Us</a>
+        <a href="#faq">FAQs</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <p class="footer-copy">&copy; <span id="year"></span> Lucky Creative Arts. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
