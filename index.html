@@ -4,12 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Lucky Creative Arts — You Dream, We Create</title>
-  <meta name="description" content="Lucky Creative Arts is a creative production, advertising, branding, rural &amp; urban marketing, and communication agency. You Dream, We Create.">
+  <meta name="description" content="Lucky Creative Arts: Creative Production, Ad Films, Documentaries, Rural &amp; Agri Marketing, and 360° Communication Agency led by Mohit Saini.">
   <meta name="theme-color" content="#F4F1EA">
 
-  <!-- Google Fonts: Archivo (Editorial Grotesque), DM Sans (Clean Body), IBM Plex Mono (Production Metadata) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" content="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="css/styles.css">
@@ -34,13 +33,7 @@
       </a>
 
       <nav class="site-nav" aria-label="Primary">
-        <button
-          class="menu-button"
-          type="button"
-          popovertarget="site-menu"
-          popovertargetaction="toggle"
-          aria-controls="site-menu"
-        >
+        <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
           <span>Menu</span>
           <svg class="menu-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
             <line x1="3" y1="8" x2="21" y2="8"></line>
@@ -49,11 +42,11 @@
         </button>
 
         <ul id="site-menu" class="site-menu" popover="auto">
-          <li><a href="#about">Studio</a></li>
+          <li><a href="#impact">Impact</a></li>
           <li><a href="#services">Services</a></li>
-          <li><a href="#work">Selected Work</a></li>
-          <li><a href="#why-us">Approach</a></li>
-          <li><a href="#faq">FAQs</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="videos.html">Videos</a></li>
           <li><a href="blog/index.html">Journal</a></li>
           <li><a class="nav-cta" href="#contact">Start a Brief &nearr;</a></li>
         </ul>
@@ -62,43 +55,53 @@
   </header>
 
   <main id="main-content">
-    <!-- Kinetic Editorial Hero -->
+    <!-- Visual Hero with Live Showreel Video -->
     <section class="hero" id="top" aria-labelledby="hero-heading">
       <div class="container hero-grid">
         <div class="hero-copy">
           <p class="mono-kicker clip-reveal" style="--d: 40ms">
-            CREATIVE PRODUCTION &amp; 360° COMMUNICATION AGENCY
+            FILMS &bull; RURAL &amp; AGRI &bull; 360° COMMUNICATION
           </p>
 
           <h1 id="hero-heading" class="hero-title">
-            <span class="line-mask"><span class="line-inner" style="--d: 90ms">You Dream,</span></span>
-            <span class="line-mask"><span class="line-inner line-accent" style="--d: 170ms">We Create.</span></span>
+            <span class="line-mask"><span class="line-inner" style="--d: 80ms">You Dream,</span></span>
+            <span class="line-mask"><span class="line-inner line-accent" style="--d: 150ms">We Create.</span></span>
           </h1>
 
-          <p class="hero-lead clip-reveal" style="--d: 240ms">
-            We help brands tell their stories, reach the right people, and build stronger connections through ad films, branding, media planning, digital marketing, and pan-India rural &amp; urban field campaigns — all under one roof.
+          <p class="hero-lead clip-reveal" style="--d: 210ms">
+            From DD Kisan documentaries and Kisan Tak — Kisan Karwaan mega-events to TV commercials, branding, and grassroots activations across India.
           </p>
 
-          <div class="hero-actions clip-reveal" style="--d: 310ms">
-            <a href="#services" class="btn btn-primary magnetic">
-              <span>Explore 10 Services</span>
+          <div class="hero-actions clip-reveal" style="--d: 270ms">
+            <a href="videos.html" class="btn btn-primary magnetic">
+              <span>Watch Video Gallery</span>
               <span class="btn-arrow" aria-hidden="true">&rarr;</span>
             </a>
-            <a href="#work" class="btn btn-secondary">View Campaign Craft</a>
+            <a href="gallery.html" class="btn btn-secondary">Image Gallery</a>
+            <a href="team.html" class="btn btn-secondary">Our Team</a>
           </div>
         </div>
 
-        <figure class="hero-figure clip-reveal" style="--d: 180ms">
+        <figure class="hero-figure clip-reveal" style="--d: 140ms">
           <div class="hero-img-wrap">
-            <img
-              src="assets/images/hero-studio.jpg"
-              alt="Commercial film production crew on a soundstage with cinema camera on dolly track"
-              fetchpriority="high"
-              width="1920"
-              height="1080"
+            <div class="hero-video-controls">
+              <button type="button" id="hero-video-toggle" class="video-ctrl-btn">Pause Reel</button>
+              <button type="button" id="hero-mute-toggle" class="video-ctrl-btn">Unmute</button>
+            </div>
+            <video
+              id="hero-showreel"
+              autoplay
+              muted
+              loop
+              playsinline
+              poster="assets/images/hero-studio.jpg"
+              width="1280"
+              height="720"
             >
+              <source src="assets/media/showreel.mp4" type="video/mp4">
+            </video>
             <div class="rotating-stamp" aria-hidden="true">
-              <svg viewBox="0 0 120 120" width="96" height="96">
+              <svg viewBox="0 0 120 120" width="92" height="92">
                 <defs>
                   <path id="stamp-circle" d="M 60, 60 m -42, 0 a 42,42 0 1,1 84,0 a 42,42 0 1,1 -84,0" />
                 </defs>
@@ -111,29 +114,28 @@
             </div>
           </div>
           <figcaption class="hero-caption">
-            <span class="mono-label">FIG 01 // FILM &amp; PRODUCTION UNIT</span>
-            <span>Concept, scripting, shoot, post-production &amp; on-ground rollout</span>
+            <span class="mono-label">SHOWREEL // PRODUCTION &amp; FIELD UNIT</span>
+            <span>Arri / Sony FS7 / Drone / Multi-Cam Events</span>
           </figcaption>
         </figure>
       </div>
 
-      <!-- Animated Agency Metrics Strip -->
       <div class="container hero-strip">
         <div class="strip-item">
-          <span class="mono-label">01 / VERTICALS</span>
-          <strong><span class="count-up" data-target="10">10</span>+ Core Disciplines</strong>
+          <span class="mono-label">01 / EXPERIENCE</span>
+          <strong><span class="count-up" data-target="10">10</span>+ Years Industry Craft</strong>
         </div>
         <div class="strip-item">
-          <span class="mono-label">02 / FOOTPRINT</span>
-          <strong>Urban Metros to Rural Mandis</strong>
+          <span class="mono-label">02 / VERTICALS</span>
+          <strong><span class="count-up" data-target="10">10</span> Integrated Disciplines</strong>
         </div>
         <div class="strip-item">
-          <span class="mono-label">03 / EXECUTION</span>
+          <span class="mono-label">03 / FOOTPRINT</span>
+          <strong><span class="count-up" data-target="25">25</span>+ Districts &amp; Pan-India</strong>
+        </div>
+        <div class="strip-item">
+          <span class="mono-label">04 / WORKFLOW</span>
           <strong><span class="count-up" data-target="360">360</span>° Concept to Ground</strong>
-        </div>
-        <div class="strip-item">
-          <span class="mono-label">04 / SECTORS</span>
-          <strong>FMCG, Agri-Tech, Govt &amp; Startups</strong>
         </div>
       </div>
     </section>
@@ -146,69 +148,193 @@
       </button>
       <div class="ticker-viewport">
         <div class="ticker-track" id="ticker-track">
-          <span>AD FILMS &amp; DOCUMENTARIES</span>
+          <span>DD KISAN DOCUMENTARIES</span>
+          <span class="sep" aria-hidden="true">/</span>
+          <span>KISAN KARWAAN MEGA EVENTS</span>
+          <span class="sep" aria-hidden="true">/</span>
+          <span>AD FILMS &amp; TVCS</span>
           <span class="sep" aria-hidden="true">/</span>
           <span>RURAL &amp; AGRI MARKETING</span>
           <span class="sep" aria-hidden="true">/</span>
           <span>FMCG BRAND ACTIVATION</span>
           <span class="sep" aria-hidden="true">/</span>
-          <span>360° MEDIA PLANNING</span>
-          <span class="sep" aria-hidden="true">/</span>
-          <span>DIGITAL &amp; INFLUENCER CAMPAIGNS</span>
-          <span class="sep" aria-hidden="true">/</span>
-          <span>OUTDOOR &amp; VEHICLE BRANDING</span>
-          <span class="sep" aria-hidden="true">/</span>
-          <span>EVENTS &amp; EXHIBITIONS</span>
-          <span class="sep" aria-hidden="true">/</span>
           <span>IEC &amp; BCC OUTREACH</span>
           <span class="sep" aria-hidden="true">/</span>
-          <!-- Seamless loop -->
-          <span aria-hidden="true">AD FILMS &amp; DOCUMENTARIES</span>
+          <span>OUTDOOR &amp; TRANSIT BRANDING</span>
+          <span class="sep" aria-hidden="true">/</span>
+          <span aria-hidden="true">DD KISAN DOCUMENTARIES</span>
+          <span class="sep" aria-hidden="true">/</span>
+          <span aria-hidden="true">KISAN KARWAAN MEGA EVENTS</span>
+          <span class="sep" aria-hidden="true">/</span>
+          <span aria-hidden="true">AD FILMS &amp; TVCS</span>
           <span class="sep" aria-hidden="true">/</span>
           <span aria-hidden="true">RURAL &amp; AGRI MARKETING</span>
           <span class="sep" aria-hidden="true">/</span>
           <span aria-hidden="true">FMCG BRAND ACTIVATION</span>
           <span class="sep" aria-hidden="true">/</span>
-          <span aria-hidden="true">360° MEDIA PLANNING</span>
-          <span class="sep" aria-hidden="true">/</span>
-          <span aria-hidden="true">DIGITAL &amp; INFLUENCER CAMPAIGNS</span>
-          <span class="sep" aria-hidden="true">/</span>
-          <span aria-hidden="true">OUTDOOR &amp; VEHICLE BRANDING</span>
-          <span class="sep" aria-hidden="true">/</span>
-          <span aria-hidden="true">EVENTS &amp; EXHIBITIONS</span>
-          <span class="sep" aria-hidden="true">/</span>
           <span aria-hidden="true">IEC &amp; BCC OUTREACH</span>
           <span class="sep" aria-hidden="true">/</span>
+          <span aria-hidden="true">OUTDOOR &amp; TRANSIT BRANDING</span>
+          <span class="sep" aria-hidden="true">/</span>
         </div>
       </div>
     </section>
 
-    <!-- About Us -->
-    <section id="about" class="section about-section" aria-labelledby="about-heading">
-      <div class="container about-grid">
-        <div class="about-left scroll-reveal">
-          <p class="mono-kicker">ABOUT LUCKY CREATIVE ARTS</p>
-          <h2 id="about-heading" class="section-title">
-            Whether it's a film, a village-level campaign, or a national launch — we make it happen.
-          </h2>
+    <!-- Impact Graphs, Geographical Presence Map & Client Logos -->
+    <section id="impact" class="section impact-section" aria-labelledby="impact-heading">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <div>
+            <p class="mono-kicker">DATA &amp; GEOGRAPHICAL PRESENCE</p>
+            <h2 id="impact-heading" class="section-title">Reach, capabilities &amp; India footprint.</h2>
+          </div>
+          <a href="team.html#geography" class="btn btn-secondary">Explore Geographical Presence &rarr;</a>
         </div>
 
-        <div class="about-right scroll-reveal">
-          <p class="body-lg">
-            We are <strong>Lucky Creative Arts</strong>, a creative production and communication agency passionate about bringing ideas to life. We help brands tell their stories, reach the right people, and build stronger connections through films, advertising, and marketing campaigns.
-          </p>
-          <p class="body-md">
-            From concept and production to branding, digital marketing, and on-ground activities, we handle every step under one roof. Our work spans video and audio production, rural and urban marketing, agri-tech promotions, FMCG campaigns, brand activation, outdoor and vehicle branding, events and exhibitions, field campaigns, and media planning.
-          </p>
-          <div class="sector-row">
-            <span class="mono-label">INDUSTRIES WE SERVE:</span>
-            <p>Businesses &bull; Startups &bull; Government Organisations &bull; NGOs &bull; FMCG &amp; Agri-Tech Brands</p>
+        <div class="graphs-grid">
+          <!-- Visual Chart 1: Campaign & Production Mix -->
+          <div class="graph-card scroll-reveal">
+            <div class="graph-head">
+              <h3>Campaign &amp; Production Mix</h3>
+              <span class="mono-label">DELIVERY SHARE</span>
+            </div>
+
+            <div class="bar-chart" aria-label="Campaign delivery breakdown">
+              <div class="bar-item">
+                <div class="bar-label-row">
+                  <span>Rural, Agri-Tech &amp; Mandi Campaigns</span>
+                  <span class="bar-pct">34%</span>
+                </div>
+                <div class="bar-track"><div class="bar-fill" style="--val: 34%"></div></div>
+              </div>
+              <div class="bar-item">
+                <div class="bar-label-row">
+                  <span>Ad Films, Documentaries &amp; TVCs</span>
+                  <span class="bar-pct">28%</span>
+                </div>
+                <div class="bar-track"><div class="bar-fill" style="--val: 28%"></div></div>
+              </div>
+              <div class="bar-item">
+                <div class="bar-label-row">
+                  <span>Events, Exhibitions &amp; FMCG Activation</span>
+                  <span class="bar-pct">22%</span>
+                </div>
+                <div class="bar-track"><div class="bar-fill" style="--val: 22%"></div></div>
+              </div>
+              <div class="bar-item">
+                <div class="bar-label-row">
+                  <span>Digital, Influencer, IEC &amp; BCC Outreach</span>
+                  <span class="bar-pct">16%</span>
+                </div>
+                <div class="bar-track"><div class="bar-fill" style="--val: 16%"></div></div>
+              </div>
+            </div>
+
+            <div class="donut-row">
+              <svg class="donut-svg" width="88" height="88" viewBox="0 0 42 42" aria-hidden="true">
+                <circle cx="21" cy="21" r="15.915" fill="transparent" stroke="#eae5da" stroke-width="6"></circle>
+                <circle cx="21" cy="21" r="15.915" fill="transparent" stroke="#D9381E" stroke-width="6" stroke-dasharray="34 66" stroke-dashoffset="25"></circle>
+                <circle cx="21" cy="21" r="15.915" fill="transparent" stroke="#121110" stroke-width="6" stroke-dasharray="28 72" stroke-dashoffset="-9"></circle>
+                <circle cx="21" cy="21" r="15.915" fill="transparent" stroke="#6e6b64" stroke-width="6" stroke-dasharray="22 78" stroke-dashoffset="-37"></circle>
+              </svg>
+              <ul class="donut-legend">
+                <li><span class="legend-dot" style="background:#D9381E"></span>Grassroots &amp; Farmer Outreach</li>
+                <li><span class="legend-dot" style="background:#121110"></span>Broadcast &amp; OTT Film Units</li>
+                <li><span class="legend-dot" style="background:#6e6b64"></span>On-Ground Events &amp; Digital</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Visual Chart 2: India Geographical Presence -->
+          <div class="graph-card scroll-reveal">
+            <div class="graph-head">
+              <h3>Our Geographical Presence</h3>
+              <span class="mono-label">PAN-INDIA EXECUTION</span>
+            </div>
+
+            <div class="geo-layout">
+              <svg class="india-map-svg" viewBox="0 0 260 280" fill="none" aria-label="Stylized map of India showing active campaign regions">
+                <!-- Stylized India Silhouette -->
+                <path d="M102 18 L122 14 L138 28 L128 46 L146 62 L168 72 L198 76 L224 68 L240 84 L226 108 L206 116 L192 104 L178 118 L174 140 L154 158 L138 186 L124 218 L112 254 L98 242 L88 210 L76 180 L58 158 L40 138 L46 116 L32 98 L48 80 L70 72 L86 52 L92 32 Z" fill="#EAE5DA" stroke="#121110" stroke-width="2" />
+                <!-- Active Heartland Belt Highlight -->
+                <path d="M74 72 L116 64 L152 78 L172 96 L156 122 L122 126 L88 114 L68 96 Z" fill="#D9381E" opacity="0.22" stroke="#D9381E" stroke-width="1.5" />
+                <!-- Studio & Field Hubs -->
+                <circle cx="98" cy="78" r="6" fill="#D9381E" />
+                <circle cx="98" cy="78" r="11" stroke="#D9381E" stroke-width="1.5" opacity="0.5" />
+                <circle cx="132" cy="96" r="5" fill="#121110" />
+                <circle cx="74" cy="102" r="4.5" fill="#121110" />
+                <circle cx="164" cy="104" r="4.5" fill="#121110" />
+                <circle cx="106" cy="230" r="4.5" fill="#121110" />
+                <text x="112" y="62" font-family="IBM Plex Mono, monospace" font-size="8.5" font-weight="700" fill="#121110">MEERUT HQ</text>
+              </svg>
+
+              <div>
+                <p class="body-md" style="margin-bottom:0.85rem">
+                  Spanning rural mandis and urban metros — capturing grassroots stories across India.
+                </p>
+                <div class="state-chip-list">
+                  <span class="state-chip is-hub">Uttar Pradesh (HQ)</span>
+                  <span class="state-chip is-hub">Delhi NCR</span>
+                  <span class="state-chip">Rajasthan</span>
+                  <span class="state-chip">Bihar</span>
+                  <span class="state-chip">Uttarakhand</span>
+                  <span class="state-chip">Haryana</span>
+                  <span class="state-chip">Punjab</span>
+                  <span class="state-chip">Madhya Pradesh</span>
+                  <span class="state-chip">Maharashtra</span>
+                  <span class="state-chip">Kerala</span>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
+
+        <!-- Real Clients From Brochure -->
+        <div class="clients-strip scroll-reveal">
+          <div class="clients-strip-head">
+            <span class="mono-kicker" style="margin:0">TRUSTED BY MEDIA, GOVT &amp; BRANDS</span>
+            <span class="mono-label">FROM BROCHURE PORTFOLIO</span>
+          </div>
+          <div class="client-badges">
+            <span class="client-badge">DD Kisan</span>
+            <span class="client-badge">India Today / Kisan Tak</span>
+            <span class="client-badge">Indian Railways</span>
+            <span class="client-badge">JK Tyre</span>
+            <span class="client-badge">Ministry of Tourism</span>
+            <span class="client-badge">UP Government</span>
+            <span class="client-badge">MeitY</span>
+            <span class="client-badge">Dainik Jagran</span>
+            <span class="client-badge">Amar Ujala</span>
+            <span class="client-badge">NDTV</span>
+            <span class="client-badge">Kerala Tourism</span>
+            <span class="client-badge">MyJio</span>
+            <span class="client-badge">DD Sports</span>
+            <span class="client-badge">The Better India</span>
+          </div>
+        </div>
+
+        <!-- Studio Infrastructure (3 Visual Cards from Brochure) -->
+        <div class="infra-grid">
+          <article class="infra-card scroll-reveal">
+            <span class="mono-num">UNIT 01 // DESIGN &amp; POST</span>
+            <h3>Post-Production Suite</h3>
+            <p>FCP Quad HD, Premiere Pro, DaVinci Resolve, 3DS Max, Maya, and full motion-graphics &amp; VFX pipeline.</p>
+          </article>
+          <article class="infra-card scroll-reveal">
+            <span class="mono-num">UNIT 02 // CAMERA &amp; DRONE</span>
+            <h3>Cinema &amp; Aerial Gear</h3>
+            <p>Arri, RED, Sony FS7 &amp; A7 III units, gimbals, drones, HMI/Kino/Red lighting kits, and electric trolleys.</p>
+          </article>
+          <article class="infra-card scroll-reveal">
+            <span class="mono-num">UNIT 03 // AUDIO STUDIO</span>
+            <h3>Recording &amp; Mastering</h3>
+            <p>Voice-over, IVR, multilingual dubbing, sound sweetening, and mixing on Pro Tools, Ableton &amp; Studio One.</p>
+          </article>
+        </div>
       </div>
     </section>
 
-    <!-- 10 Services Interactive Split Showcase (Hover/Click Row -> Live Visual Preview) -->
+    <!-- Interactive 10 Services Split Showcase -->
     <section id="services" class="section services-section" aria-labelledby="services-heading">
       <div class="container">
         <div class="section-header scroll-reveal">
@@ -227,13 +353,13 @@
 
         <div class="services-split">
           <div class="services-ledger" id="services-grid">
-            <article class="service-row is-selected scroll-reveal" tabindex="0" data-category="field" data-img="assets/images/rural-agri.jpg" data-tag="RURAL &amp; FIELD" data-deliverables="Agri-Tech Marketing • Farmer Engagement • Mandi Campaigns • Village Promotions">
+            <article class="service-row is-selected scroll-reveal" tabindex="0" data-category="field" data-img="assets/media/event-06.jpg" data-tag="RURAL &amp; FIELD" data-deliverables="Agri-Tech • Farmer Engagement • Mandi Campaigns • Village Promotions">
               <div class="row-head">
                 <span class="mono-num">01</span>
                 <h3 class="row-title">Rural &amp; Agri Marketing</h3>
                 <span class="row-cat">Rural &amp; Field</span>
               </div>
-              <p class="row-desc">The real market often begins beyond the city limits. We take brands into rural India through agri-tech marketing, farmer engagement, mandi campaigns, village promotions, and field activities that bring products closer to farming communities.</p>
+              <p class="row-desc">Agri-tech marketing, farmer engagement, mandi campaigns, and village-level field activities.</p>
             </article>
 
             <article class="service-row scroll-reveal" tabindex="0" data-category="field" data-img="assets/images/brand-activation.jpg" data-tag="ACTIVATION" data-deliverables="Product Sampling • FMCG Promotions • Mall Activations • Retail Campaigns">
@@ -242,7 +368,7 @@
                 <h3 class="row-title">FMCG &amp; Urban-Rural Brand Activation</h3>
                 <span class="row-cat">Activation</span>
               </div>
-              <p class="row-desc">A product gets noticed when people experience it. From product sampling and FMCG promotions to mall activations, retail campaigns, and consumer engagement, we create brand experiences that turn attention into action.</p>
+              <p class="row-desc">Product sampling, mall activations, retail campaigns, and live consumer engagement.</p>
             </article>
 
             <article class="service-row scroll-reveal" tabindex="0" data-category="media" data-img="assets/images/digital-influencer.jpg" data-tag="STRATEGY" data-deliverables="Sales Planning • Market Development • Promotions • Customer Engagement">
@@ -251,7 +377,7 @@
                 <h3 class="row-title">360 Degree Marketing &amp; Sales Solutions</h3>
                 <span class="row-cat">Strategy</span>
               </div>
-              <p class="row-desc">One brand. Every direction. One clear goal. We bring marketing, sales planning, market development, promotions, and customer engagement together to help businesses grow their reach and strengthen their market presence.</p>
+              <p class="row-desc">Unified marketing, sales planning, market development, and customer engagement.</p>
             </article>
 
             <article class="service-row scroll-reveal" tabindex="0" data-category="media" data-img="assets/images/outdoor-transit.jpg" data-tag="MEDIA BUYING" data-deliverables="Television • Satellite &amp; Cable TV • Radio • Newspapers &amp; Print Media">
@@ -260,7 +386,7 @@
                 <h3 class="row-title">Media Planning &amp; Advertising</h3>
                 <span class="row-cat">Media Buying</span>
               </div>
-              <p class="row-desc">Every message deserves the right audience. We plan and execute advertising campaigns across television, satellite and cable TV, radio, newspapers, and print media, making every media placement count.</p>
+              <p class="row-desc">Strategic media buying across TV, satellite/cable, radio, newspapers, and print.</p>
             </article>
 
             <article class="service-row scroll-reveal" tabindex="0" data-category="media" data-img="assets/images/digital-influencer.jpg" data-tag="DIGITAL" data-deliverables="Social Media • SEO • Influencer Collaborations • Celebrity &amp; OTT Campaigns">
@@ -269,25 +395,25 @@
                 <h3 class="row-title">Digital Marketing &amp; Influencer Campaigns</h3>
                 <span class="row-cat">Digital</span>
               </div>
-              <p class="row-desc">Where attention goes, brands should follow. From social media marketing, SEO, and digital advertising to influencer collaborations, celebrity promotions, and OTT campaigns, we make brands part of the digital conversation.</p>
+              <p class="row-desc">Social media marketing, SEO, influencer collaborations, celebrity &amp; OTT campaigns.</p>
             </article>
 
-            <article class="service-row scroll-reveal" tabindex="0" data-category="studio" data-img="assets/images/hero-studio.jpg" data-tag="PRODUCTION" data-deliverables="Ad Films • Corporate Videos • Documentaries • Scripting &amp; Post-Production">
+            <article class="service-row scroll-reveal" tabindex="0" data-category="studio" data-img="assets/media/anup-pandey.jpg" data-tag="PRODUCTION" data-deliverables="Ad Films • Corporate Videos • Documentaries • Scripting &amp; Post-Production">
               <div class="row-head">
                 <span class="mono-num">06</span>
                 <h3 class="row-title">Film, Video &amp; Audio Production</h3>
                 <span class="row-cat">Production</span>
               </div>
-              <p class="row-desc">A good story doesn't just get watched; it gets remembered. We turn ideas into ad films, corporate videos, documentaries, and promotional content through creative conceptualisation, scripting, filming, and post-production.</p>
+              <p class="row-desc">Ad films, corporate videos, documentaries, and promotional content from script to master.</p>
             </article>
 
-            <article class="service-row scroll-reveal" tabindex="0" data-category="studio" data-img="assets/images/events-exhibitions.jpg" data-tag="BRAND &amp; PRINT" data-deliverables="Logo &amp; Identity • Multilingual Translation • Brochures • Banners &amp; Printing">
+            <article class="service-row scroll-reveal" tabindex="0" data-category="studio" data-img="assets/media/event-01.jpg" data-tag="BRAND &amp; PRINT" data-deliverables="Logo &amp; Identity • Multilingual Translation • Brochures • Banners &amp; Printing">
               <div class="row-head">
                 <span class="mono-num">07</span>
                 <h3 class="row-title">Branding, Design &amp; Printing Solutions</h3>
                 <span class="row-cat">Brand &amp; Print</span>
               </div>
-              <p class="row-desc">Before a brand speaks, its identity makes the first impression. From logo design and brand identity to creative campaigns, multilingual translation, brochures, catalogues, posters, banners, and printing, we make every visual count.</p>
+              <p class="row-desc">Brand identity, multilingual translation, brochures, catalogues, posters, and printing.</p>
             </article>
 
             <article class="service-row scroll-reveal" tabindex="0" data-category="field" data-img="assets/images/outdoor-transit.jpg" data-tag="OUTDOOR" data-deliverables="Hoardings • Wall Paintings • Auto &amp; Vehicle Branding • Shop Boards &amp; Displays">
@@ -296,37 +422,36 @@
                 <h3 class="row-title">Outdoor, Transit &amp; Retail Branding</h3>
                 <span class="row-cat">Outdoor</span>
               </div>
-              <p class="row-desc">Why stay on screens when the whole city can be your canvas? We bring brands to streets and marketplaces through hoardings, wall paintings, auto-rickshaw and vehicle branding, shop boards, and retail displays.</p>
+              <p class="row-desc">Hoardings, wall paintings, auto-rickshaw &amp; vehicle wraps, shop boards, and displays.</p>
             </article>
 
-            <article class="service-row scroll-reveal" tabindex="0" data-category="field" data-img="assets/images/events-exhibitions.jpg" data-tag="EVENTS" data-deliverables="Fairs &amp; Jatras • Exhibitions • Stall Fabrication • Farmer Meets &amp; Launches">
+            <article class="service-row scroll-reveal" tabindex="0" data-category="field" data-img="assets/media/event-04.jpg" data-tag="EVENTS" data-deliverables="Fairs &amp; Jatras • Exhibitions • Stall Fabrication • Farmer Meets &amp; Launches">
               <div class="row-head">
                 <span class="mono-num">09</span>
                 <h3 class="row-title">Events, Exhibitions &amp; Field Promotions</h3>
                 <span class="row-cat">Events</span>
               </div>
-              <p class="row-desc">The best connections often happen face to face. From fairs, jatras, exhibitions, and sports events to product launches, stall fabrication, farmer meets, and field promotions, we take brands where people come together.</p>
+              <p class="row-desc">Fairs, jatras, exhibitions, stall fabrication, product launches, and farmer meets.</p>
             </article>
 
-            <article class="service-row scroll-reveal" tabindex="0" data-category="media" data-img="assets/images/rural-agri.jpg" data-tag="OUTREACH" data-deliverables="IEC &amp; BCC Campaigns • Market Research • Field Studies • App Onboarding">
+            <article class="service-row scroll-reveal" tabindex="0" data-category="media" data-img="assets/media/event-08.jpg" data-tag="OUTREACH" data-deliverables="IEC &amp; BCC Campaigns • Market Research • Field Studies • App Onboarding">
               <div class="row-head">
                 <span class="mono-num">10</span>
                 <h3 class="row-title">Communication, Research &amp; Outreach Solutions</h3>
                 <span class="row-cat">Outreach</span>
               </div>
-              <p class="row-desc">Every effective campaign begins with understanding its audience. We develop IEC and BCC campaigns, conduct market research and consumer surveys, support field studies, and manage app registrations and customer onboarding to connect organisations with communities.</p>
+              <p class="row-desc">IEC &amp; BCC campaigns, consumer surveys, field studies, and customer onboarding.</p>
             </article>
           </div>
 
-          <!-- Sticky Live Preview Panel -->
           <aside class="service-preview" id="service-preview" aria-live="polite">
             <div class="preview-img-box">
-              <img id="preview-img" src="assets/images/rural-agri.jpg" alt="Rural &amp; Agri Marketing preview" width="1280" height="720">
+              <img id="preview-img" src="assets/media/event-06.jpg" alt="Rural &amp; Agri Marketing preview" width="1280" height="720">
               <span class="preview-badge" id="preview-tag">RURAL &amp; FIELD</span>
             </div>
             <div class="preview-body">
               <h3 id="preview-title">Rural &amp; Agri Marketing</h3>
-              <p id="preview-deliverables" class="preview-deliverables">Agri-Tech Marketing • Farmer Engagement • Mandi Campaigns • Village Promotions</p>
+              <p id="preview-deliverables" class="preview-deliverables">Agri-Tech • Farmer Engagement • Mandi Campaigns • Village Promotions</p>
               <a href="#contact" class="btn btn-primary btn-full" id="preview-cta">Brief This Service &nearr;</a>
             </div>
           </aside>
@@ -334,236 +459,164 @@
       </div>
     </section>
 
-    <!-- Selected Work Gallery (with Scroll Curtain Reveals) -->
-    <section id="work" class="section showcase-section" aria-labelledby="work-heading">
+    <!-- Leadership & Core Team Preview -->
+    <section id="team" class="section" aria-labelledby="team-heading">
       <div class="container">
         <div class="section-header scroll-reveal">
           <div>
-            <p class="mono-kicker">CAMPAIGN CRAFT &amp; FIELD EXECUTION</p>
-            <h2 id="work-heading" class="section-title">From soundstages to rural mandis.</h2>
+            <p class="mono-kicker">LEADERSHIP &amp; CREATIVE TEAM</p>
+            <h2 id="team-heading" class="section-title">The storytellers behind the lens.</h2>
           </div>
-          <p class="section-sub">
-            Every medium requires its own discipline — whether it is a commercial film unit, a village LED van activation, a mall launch, or an exhibition pavilion.
-          </p>
+          <a href="team.html" class="btn btn-secondary">Full Team &amp; Expertise &rarr;</a>
         </div>
 
-        <div class="gallery-grid">
-          <figure class="gallery-item scroll-reveal">
-            <div class="gallery-img-wrap curtain-reveal">
-              <img src="assets/images/rural-agri.jpg" alt="Branded LED van engaging farmers in golden rural fields" loading="lazy" width="1280" height="720">
+        <div class="team-grid">
+          <article class="team-card scroll-reveal">
+            <div class="team-photo">
+              <div class="team-monogram" aria-hidden="true">MS</div>
             </div>
-            <figcaption>
-              <span class="mono-label">FIG 02 // RURAL &amp; AGRI-TECH</span>
-              <h3>Mandi Campaigns &amp; Farmer Outreach</h3>
-              <p>Village-level demonstrations, mobile LED vans, and community engagement across heartland markets.</p>
-            </figcaption>
-          </figure>
+            <div class="team-info">
+              <span class="team-role">Founder &amp; Creative Director</span>
+              <h3>Mohit Saini</h3>
+              <p class="team-bio">8+ years in journalism, documentary filmmaking &amp; visual communication across ANI, India News, Gaon Connection, DD Kisan, and India Today Group's Kisan Karwaan.</p>
+              <div class="team-credits">DD KISAN &bull; KISAN TAK &bull; ANI &bull; INDIA NEWS</div>
+            </div>
+          </article>
 
-          <figure class="gallery-item scroll-reveal">
-            <div class="gallery-img-wrap curtain-reveal">
-              <img src="assets/images/brand-activation.jpg" alt="Urban FMCG brand activation booth inside a contemporary mall" loading="lazy" width="1280" height="720">
+          <article class="team-card scroll-reveal">
+            <div class="team-photo">
+              <img src="assets/media/anup-pandey.jpg" alt="Anup Kumar Pandey, Director of Photography and Cinematographer on set with cinema cameras" loading="lazy" width="800" height="800">
             </div>
-            <figcaption>
-              <span class="mono-label">FIG 03 // FMCG ACTIVATION</span>
-              <h3>Mall &amp; Retail Consumer Experiences</h3>
-              <p>Interactive product sampling and live retail engagement built to turn attention into action.</p>
-            </figcaption>
-          </figure>
+            <div class="team-info">
+              <span class="team-role">Director of Photography (DOP)</span>
+              <h3>Anup Kumar Pandey</h3>
+              <p class="team-bio">10+ years since 2015 across Zee TV (Jamai Raja, Bhootu), Sony TV (Mere Sai), Colors TV (Fanaa), Netflix (Majnu Saloon), and feature films as DOP &amp; 2nd DOP.</p>
+              <div class="team-credits">NETFLIX &bull; ZEE TV &bull; SONY TV &bull; FEATURE FILMS</div>
+            </div>
+          </article>
 
-          <figure class="gallery-item scroll-reveal">
-            <div class="gallery-img-wrap curtain-reveal">
-              <img src="assets/images/digital-influencer.jpg" alt="Digital and influencer production studio with camera crew and color grading" loading="lazy" width="1280" height="720">
+          <article class="team-card scroll-reveal">
+            <div class="team-photo">
+              <img src="assets/media/kapil-chauhan.jpg" alt="Portrait of Kapil Chauhan, Writer and Director at Lucky Creative Arts" loading="lazy" width="800" height="800">
             </div>
-            <figcaption>
-              <span class="mono-label">FIG 04 // DIGITAL &amp; STUDIO</span>
-              <h3>Creator Content &amp; Film Post-Production</h3>
-              <p>Ad films, creator collaborations, OTT campaigns, and digital storytelling.</p>
-            </figcaption>
-          </figure>
-
-          <figure class="gallery-item scroll-reveal">
-            <div class="gallery-img-wrap curtain-reveal">
-              <img src="assets/images/outdoor-transit.jpg" alt="Illuminated outdoor hoarding and transit bus branding at dusk" loading="lazy" width="1280" height="720">
+            <div class="team-info">
+              <span class="team-role">Writer &amp; Director</span>
+              <h3>Kapil Chauhan</h3>
+              <p class="team-bio">Leads narrative scripting, fiction &amp; non-fiction direction, docudramas, and campaign storytelling across commercial and social-impact formats.</p>
+              <div class="team-credits">SCRIPTING &bull; DIRECTION &bull; DOCUDRAMA</div>
             </div>
-            <figcaption>
-              <span class="mono-label">FIG 05 // OUTDOOR &amp; TRANSIT</span>
-              <h3>Citywide Hoardings &amp; Fleet Wraps</h3>
-              <p>High-visibility billboards, auto-rickshaw wraps, wall paintings, and retail signage.</p>
-            </figcaption>
-          </figure>
-
-          <figure class="gallery-item gallery-item--wide scroll-reveal">
-            <div class="gallery-img-wrap curtain-reveal">
-              <img src="assets/images/events-exhibitions.jpg" alt="Custom fabricated exhibition pavilion with architectural lighting" loading="lazy" width="1280" height="720">
-            </div>
-            <figcaption>
-              <span class="mono-label">FIG 06 // EVENTS &amp; EXHIBITIONS</span>
-              <h3>Trade Expos, Jatras &amp; Stall Fabrication</h3>
-              <p>Turnkey architectural booths, product launches, sports sponsorships, and regional fairs.</p>
-            </figcaption>
-          </figure>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- Why Choose Us (Tactile Ink-Invert Print Grid) -->
-    <section id="why-us" class="section why-section" aria-labelledby="why-heading">
+    <!-- Real Event Image & YouTube Video Gallery Preview -->
+    <section id="work" class="section blog-section" aria-labelledby="work-heading">
       <div class="container">
         <div class="section-header scroll-reveal">
           <div>
-            <p class="mono-kicker">WHY CHOOSE US</p>
-            <h2 id="why-heading" class="section-title">Ten principles behind every campaign.</h2>
+            <p class="mono-kicker">REAL CAMPAIGN MEDIA</p>
+            <h2 id="work-heading" class="section-title">Image &amp; YouTube Video Galleries.</h2>
           </div>
-          <p class="section-sub">
-            Practical ideas, budget-conscious media planning, and on-ground accountability.
-          </p>
+          <div style="display:flex;gap:0.6rem;flex-wrap:wrap">
+            <a href="gallery.html" class="btn btn-primary">All Photos (10+) &rarr;</a>
+            <a href="videos.html" class="btn btn-secondary">All YouTube Videos (16) &rarr;</a>
+          </div>
         </div>
 
-        <ol class="pillars-table">
-          <li class="pillar-cell scroll-reveal">
-            <span class="mono-num">01</span>
-            <h3>Ideas That Work</h3>
-            <p>Creative ideas matter when they solve a brand's communication or marketing needs. We focus on concepts that are practical, relevant, and ready for execution.</p>
-          </li>
-          <li class="pillar-cell scroll-reveal">
-            <span class="mono-num">02</span>
-            <h3>Understanding the Market</h3>
-            <p>Every market behaves differently. We consider local audiences, buying habits, competition, and regional preferences before planning a campaign.</p>
-          </li>
-          <li class="pillar-cell scroll-reveal">
-            <span class="mono-num">03</span>
-            <h3>Multiple Services, One Agency</h3>
-            <p>From films and branding to digital marketing, media buying, and field promotions, clients can manage multiple marketing requirements through one team.</p>
-          </li>
-          <li class="pillar-cell scroll-reveal">
-            <span class="mono-num">04</span>
-            <h3>Right Reach, Right Audience</h3>
-            <p>A campaign is only useful when it reaches the people it is meant for. We plan activities around target audiences, locations, and suitable communication channels.</p>
-          </li>
-          <li class="pillar-cell scroll-reveal">
-            <span class="mono-num">05</span>
-            <h3>Budget-Conscious Planning</h3>
-            <p>Every marketing investment needs a purpose. We select suitable media, resources, and campaign activities to make the best use of available budgets.</p>
-          </li>
-          <li class="pillar-cell scroll-reveal">
-            <span class="mono-num">06</span>
-            <h3>Planning Meets Ground Reality</h3>
-            <p>A campaign must work beyond the presentation. We consider local conditions, permissions, logistics, people, and execution challenges before taking ideas to the field.</p>
-          </li>
-          <li class="pillar-cell scroll-reveal">
-            <span class="mono-num">07</span>
-            <h3>Consistency Across Channels</h3>
-            <p>From an advertisement to a shop board or a field campaign, every brand interaction should feel connected. We keep communication and branding aligned across platforms.</p>
-          </li>
-          <li class="pillar-cell scroll-reveal">
-            <span class="mono-num">08</span>
-            <h3>Clear Coordination &amp; Accountability</h3>
-            <p>Defined responsibilities, regular updates, and direct communication help clients stay informed and projects stay organised.</p>
-          </li>
-          <li class="pillar-cell scroll-reveal">
-            <span class="mono-num">09</span>
-            <h3>Quality &amp; Timely Delivery</h3>
-            <p>Creative standards and deadlines both matter. We maintain quality checks and follow planned timelines across production, marketing, and campaign execution.</p>
-          </li>
-          <li class="pillar-cell scroll-reveal">
-            <span class="mono-num">10</span>
-            <h3>Focus on Campaign Outcomes</h3>
-            <p>Reach, engagement, awareness, and sales all serve different purposes. We align campaign activities with the brand's actual objectives and review their performance.</p>
-          </li>
-        </ol>
+        <div class="photo-gallery-grid" style="margin-block-end:2rem">
+          <figure class="photo-tile scroll-reveal">
+            <img src="assets/media/event-03.jpg" alt="Lamp lighting ceremony at Kisan Karwaan 2.0" loading="lazy" width="1280" height="800">
+            <figcaption><span>Kisan Karwaan 2.0 Inauguration</span><span class="mono-label">EVENT</span></figcaption>
+          </figure>
+          <figure class="photo-tile scroll-reveal">
+            <img src="assets/media/event-04.jpg" alt="Packed auditorium of farmers at Zonal Kisan Mahasabha" loading="lazy" width="1280" height="800">
+            <figcaption><span>Zonal Kisan Mahasabha</span><span class="mono-label">AUDITORIUM</span></figcaption>
+          </figure>
+          <figure class="photo-tile scroll-reveal">
+            <img src="assets/media/event-06.jpg" alt="Women farmers delegation at Kisan Karwaan 2.0" loading="lazy" width="1280" height="800">
+            <figcaption><span>75 Districts Farmer Delegation</span><span class="mono-label">OUTREACH</span></figcaption>
+          </figure>
+          <figure class="photo-tile scroll-reveal">
+            <img src="assets/media/event-09.jpg" alt="Cultural performance on stage at Kisan Karwaan 2.0" loading="lazy" width="1280" height="800">
+            <figcaption><span>Cultural Stage Production</span><span class="mono-label">STAGE</span></figcaption>
+          </figure>
+        </div>
+
+        <div class="video-grid">
+          <article class="video-card scroll-reveal">
+            <a class="video-thumb-btn" href="videos.html">
+              <img src="https://i.ytimg.com/vi/16QzGqnSVrQ/hqdefault.jpg" alt="Bagwan Ki Rasoi Episode 03 DD Kisan" loading="lazy" width="480" height="360">
+              <span class="play-badge" aria-hidden="true">&#9654;</span>
+            </a>
+            <div class="video-body">
+              <span class="mono-label">DD KISAN</span>
+              <h3>बाग़बान की रसोई | Episode 03 | Bagwan Ki Rasoi</h3>
+              <a class="video-yt-link" href="https://youtu.be/16QzGqnSVrQ?si=nQfkD1fol9bAD_bv" target="_blank" rel="noopener noreferrer">Watch on YouTube &nearr;</a>
+            </div>
+          </article>
+
+          <article class="video-card scroll-reveal">
+            <a class="video-thumb-btn" href="videos.html">
+              <img src="https://i.ytimg.com/vi/OUmHBEeaQbo/hqdefault.jpg" alt="CSR Short Film NABARD Sravasti Uttar Pradesh" loading="lazy" width="480" height="360">
+              <span class="play-badge" aria-hidden="true">&#9654;</span>
+            </a>
+            <div class="video-body">
+              <span class="mono-label">CSR SHORT FILM</span>
+              <h3>CSR Short Film "NABARD" Sravasti Uttar Pradesh</h3>
+              <a class="video-yt-link" href="https://www.youtube.com/watch?v=OUmHBEeaQbo" target="_blank" rel="noopener noreferrer">Watch on YouTube &nearr;</a>
+            </div>
+          </article>
+
+          <article class="video-card scroll-reveal">
+            <a class="video-thumb-btn" href="videos.html">
+              <img src="https://i.ytimg.com/vi/fTCKXI-WcH0/hqdefault.jpg" alt="Ministry of Culture and India Today Group AajTak" loading="lazy" width="480" height="360">
+              <span class="play-badge" aria-hidden="true">&#9654;</span>
+            </a>
+            <div class="video-body">
+              <span class="mono-label">INDIA TODAY / AAJTAK</span>
+              <h3>संस्कृति मंत्रालय &amp; India Today Group — Azadi Ka Amrit Mahotsav</h3>
+              <a class="video-yt-link" href="https://www.youtube.com/watch?v=fTCKXI-WcH0" target="_blank" rel="noopener noreferrer">Watch on YouTube &nearr;</a>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
-    <!-- FAQs -->
-    <section id="faq" class="section faq-section" aria-labelledby="faq-heading">
-      <div class="container faq-container">
-        <div class="faq-header scroll-reveal">
+    <!-- Testimonials from Brochure -->
+    <section class="section" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section-header scroll-reveal">
           <div>
-            <p class="mono-kicker">FREQUENTLY ASKED QUESTIONS</p>
-            <h2 id="faq-heading" class="section-title">Everything you need to know.</h2>
+            <p class="mono-kicker">CLIENT TESTIMONIALS</p>
+            <h2 id="testimonials-heading" class="section-title">What partners say.</h2>
           </div>
-          <button
-            type="button"
-            class="btn btn-secondary faq-toggle-all"
-            commandfor="faq-accordion"
-            command="--toggle-all"
-            aria-expanded="false"
-          >
-            <span class="expand">Expand all</span>
-            <span class="collapse">Collapse all</span>
-          </button>
         </div>
 
-        <div class="accordion" id="faq-accordion">
-          <details open>
-            <summary>1. What is Lucky Creative Arts, and what services does it offer?</summary>
-            <div class="faq-body">
-              <p>Lucky Creative Arts is a creative production, marketing, and communication agency offering solutions across films, branding, advertising, and rural and urban marketing.</p>
+        <div class="testimonials-grid">
+          <article class="testimonial-card scroll-reveal">
+            <blockquote>“Lucky Creative Arts is a very tactical production house and can turn around difficult shoots in a short period of time. Very impressed with their post-production timelines &amp; output.”</blockquote>
+            <div class="testimonial-author">
+              <strong>Navtesh Kumar</strong>
+              <span>Founder &amp; CEO, Navtesh Kumar Films</span>
             </div>
-          </details>
+          </article>
 
-          <details>
-            <summary>2. What makes Lucky Creative Arts different from other creative agencies?</summary>
-            <div class="faq-body">
-              <p>Our combination of creative production, media planning, and on-ground marketing allows clients to manage multiple campaign needs under one roof.</p>
+          <article class="testimonial-card scroll-reveal">
+            <blockquote>“I've worked with numerous production companies in my time, but I can honestly say that for me, Lucky Creative Arts rate as one of the very top company.”</blockquote>
+            <div class="testimonial-author">
+              <strong>Shreya Sinha</strong>
+              <span>Actor &amp; Model</span>
             </div>
-          </details>
+          </article>
 
-          <details>
-            <summary>3. What types of video production services do you offer?</summary>
-            <div class="faq-body">
-              <p>We produce ad films, corporate videos, documentaries, promotional films, and other audio-visual content.</p>
+          <article class="testimonial-card scroll-reveal">
+            <blockquote>“Working with LCA is very collaborative and flexible experience. Their relaxed style allowed us to manage ongoing needs of the business whilst filming &amp; shooting took place.”</blockquote>
+            <div class="testimonial-author">
+              <strong>Sameer Bagai</strong>
+              <span>Founder, Bagai Steel Ghaziabad</span>
             </div>
-          </details>
-
-          <details>
-            <summary>4. Which industries do you work with?</summary>
-            <div class="faq-body">
-              <p>We work with businesses, startups, government organisations, NGOs, FMCG brands, and companies across various sectors.</p>
-            </div>
-          </details>
-
-          <details>
-            <summary>5. Do you provide customised marketing and advertising solutions?</summary>
-            <div class="faq-body">
-              <p>Yes, every campaign is planned around the client's objectives, target audience, market requirements, and budget.</p>
-            </div>
-          </details>
-
-          <details>
-            <summary>6. Do you handle both rural and urban marketing campaigns?</summary>
-            <div class="faq-body">
-              <p>Yes, our services cover village-level promotions, agri marketing, mandi campaigns, retail activations, and urban brand promotions.</p>
-            </div>
-          </details>
-
-          <details>
-            <summary>7. Can you manage an entire campaign from planning to execution?</summary>
-            <div class="faq-body">
-              <p>Yes, we handle campaign conceptualisation, creative development, media planning, production, and on-ground execution.</p>
-            </div>
-          </details>
-
-          <details>
-            <summary>8. Do you provide digital marketing and traditional advertising services?</summary>
-            <div class="faq-body">
-              <p>Yes, our services include social media marketing, digital advertising, TV, radio, newspaper, and outdoor advertising.</p>
-            </div>
-          </details>
-
-          <details>
-            <summary>9. Do you work on government and social awareness campaigns?</summary>
-            <div class="faq-body">
-              <p>Yes, we undertake communication projects including IEC and BCC campaigns, public awareness activities, and community outreach.</p>
-            </div>
-          </details>
-
-          <details>
-            <summary>10. Where can we view your previous work and discuss a project?</summary>
-            <div class="faq-body">
-              <p>You can explore our portfolio through our website and contact our team to discuss your requirements and project ideas.</p>
-            </div>
-          </details>
+          </article>
         </div>
       </div>
     </section>
@@ -592,7 +645,6 @@
               <h3 class="blog-title">
                 <a href="blog/rural-agri-marketing-india.html">Beyond the Metro: How Mandi Campaigns &amp; Mobile Vans Win Rural India</a>
               </h3>
-              <p class="blog-excerpt">Why real brand trust in farming communities is built face-to-face through local demonstrations, regional languages, and ground-ready logistics.</p>
               <span class="blog-read-more">Read Article &rarr;</span>
             </div>
           </article>
@@ -609,7 +661,6 @@
               <h3 class="blog-title">
                 <a href="blog/ad-film-production-storytelling.html">From Script to Soundstage: Crafting Ad Films That Stay Remembered</a>
               </h3>
-              <p class="blog-excerpt">A good story doesn't just get watched — here is how concept, scripting, cinematography, and post-production align for brand recall.</p>
               <span class="blog-read-more">Read Article &rarr;</span>
             </div>
           </article>
@@ -626,7 +677,6 @@
               <h3 class="blog-title">
                 <a href="blog/fmcg-brand-activation-playbook.html">Turning Footfall Into Action: The Urban–Rural FMCG Activation Playbook</a>
               </h3>
-              <p class="blog-excerpt">How product sampling, mall experiences, and retail displays convert passive awareness into measurable trial and repeat sales.</p>
               <span class="blog-read-more">Read Article &rarr;</span>
             </div>
           </article>
@@ -634,25 +684,88 @@
       </div>
     </section>
 
-    <!-- Contact / Project Brief -->
+    <!-- FAQs -->
+    <section id="faq" class="section faq-section" aria-labelledby="faq-heading">
+      <div class="container faq-container">
+        <div class="faq-header scroll-reveal">
+          <div>
+            <p class="mono-kicker">FREQUENTLY ASKED QUESTIONS</p>
+            <h2 id="faq-heading" class="section-title">Everything you need to know.</h2>
+          </div>
+          <button type="button" class="btn btn-secondary faq-toggle-all" commandfor="faq-accordion" command="--toggle-all" aria-expanded="false">
+            <span class="expand">Expand all</span>
+            <span class="collapse">Collapse all</span>
+          </button>
+        </div>
+
+        <div class="accordion" id="faq-accordion">
+          <details open>
+            <summary>1. What is Lucky Creative Arts, and what services does it offer?</summary>
+            <div class="faq-body"><p>Lucky Creative Arts is a creative production, marketing, and communication agency offering solutions across films, branding, advertising, and rural and urban marketing.</p></div>
+          </details>
+          <details>
+            <summary>2. What makes Lucky Creative Arts different from other creative agencies?</summary>
+            <div class="faq-body"><p>Our combination of creative production, media planning, and on-ground marketing allows clients to manage multiple campaign needs under one roof.</p></div>
+          </details>
+          <details>
+            <summary>3. What types of video production services do you offer?</summary>
+            <div class="faq-body"><p>We produce ad films, corporate videos, documentaries, promotional films, and other audio-visual content.</p></div>
+          </details>
+          <details>
+            <summary>4. Which industries do you work with?</summary>
+            <div class="faq-body"><p>We work with businesses, startups, government organisations, NGOs, FMCG brands, and companies across various sectors.</p></div>
+          </details>
+          <details>
+            <summary>5. Do you handle both rural and urban marketing campaigns?</summary>
+            <div class="faq-body"><p>Yes, our services cover village-level promotions, agri marketing, mandi campaigns, retail activations, and urban brand promotions.</p></div>
+          </details>
+          <details>
+            <summary>6. Can you manage an entire campaign from planning to execution?</summary>
+            <div class="faq-body"><p>Yes, we handle campaign conceptualisation, creative development, media planning, production, and on-ground execution.</p></div>
+          </details>
+          <details>
+            <summary>7. Do you work on government and social awareness campaigns?</summary>
+            <div class="faq-body"><p>Yes, we undertake communication projects including IEC and BCC campaigns, public awareness activities, and community outreach.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Project Brief with Exact Meerut Head Office Details -->
     <section id="contact" class="section contact-section" aria-labelledby="contact-heading">
       <div class="container contact-grid">
         <div class="contact-info scroll-reveal">
-          <p class="mono-kicker mono-kicker--light">START A CONVERSATION</p>
+          <p class="mono-kicker mono-kicker--light">GET IN TOUCH</p>
           <h2 id="contact-heading" class="section-title">
-            Have a brief, a product launch, or a field campaign?
+            Let's create your next story.
           </h2>
-          <p class="body-lg">
-            Share your objectives, target markets, and timeline. Our production and strategy team will get back with a practical, budget-aligned plan.
-          </p>
+
+          <div class="office-details">
+            <div class="office-item">
+              <strong>Head Office</strong>
+              <p>716, Gopla Road Rithani Meerut, Near Rithani Metro Station, Meerut, 250103, UP, India</p>
+            </div>
+            <div class="office-item">
+              <strong>For Enquiry (10AM to 5PM, Mon to Sat)</strong>
+              <p><a href="tel:+918126154033">+91-8126154033</a></p>
+            </div>
+            <div class="office-item">
+              <strong>Email</strong>
+              <p><a href="mailto:contact@luckycreativearts.com">contact@luckycreativearts.com</a></p>
+            </div>
+          </div>
 
           <div class="social-block">
-            <span class="mono-label">FOLLOW LUCKY CREATIVE ARTS</span>
+            <span class="mono-label">SOCIAL &amp; FIELD REELS</span>
             <ul class="social-links">
               <li><a href="https://youtube.com/@luckycreativearts1?si=ahvsuvGjvzwmm_R2" target="_blank" rel="noopener noreferrer">YouTube &nearr;</a></li>
               <li><a href="https://www.instagram.com/luckycreativearts_?jplx=MWxxanJkeGJ1ODZ4MA==" target="_blank" rel="noopener noreferrer">Instagram &nearr;</a></li>
               <li><a href="https://www.facebook.com/share/1AJqQ3yVms/" target="_blank" rel="noopener noreferrer">Facebook &nearr;</a></li>
               <li><a href="https://www.linkedin.com/company/lucky-creative-arts/" target="_blank" rel="noopener noreferrer">LinkedIn &nearr;</a></li>
+              <li><a href="https://www.facebook.com/share/v/1DmXU3VVnw/" target="_blank" rel="noopener noreferrer">FB Reel 1 &nearr;</a></li>
+              <li><a href="https://www.facebook.com/share/v/1F7t9Mevxe/" target="_blank" rel="noopener noreferrer">FB Reel 2 &nearr;</a></li>
+              <li><a href="https://www.facebook.com/share/v/1EayYgWaNy/" target="_blank" rel="noopener noreferrer">FB Reel 3 &nearr;</a></li>
+              <li><a href="https://www.facebook.com/share/v/1HKVExMyND/" target="_blank" rel="noopener noreferrer">FB Reel 4 &nearr;</a></li>
             </ul>
           </div>
         </div>
@@ -712,15 +825,14 @@
     <div class="container footer-inner">
       <div>
         <span class="brand-name">Lucky Creative Arts</span>
-        <p class="footer-tagline">You Dream, We Create — Creative Production, Media &amp; Field Marketing.</p>
+        <p class="footer-tagline">You Dream, We Create — Meerut &bull; New Delhi &bull; Pan-India</p>
       </div>
       <nav class="footer-links" aria-label="Footer">
-        <a href="#about">Studio</a>
-        <a href="#services">Services</a>
-        <a href="#work">Work</a>
-        <a href="#why-us">Approach</a>
-        <a href="#faq">FAQs</a>
+        <a href="team.html">Team</a>
+        <a href="gallery.html">Image Gallery</a>
+        <a href="videos.html">Video Gallery</a>
         <a href="blog/index.html">Journal</a>
+        <a href="#services">Services</a>
         <a href="#contact">Contact</a>
       </nav>
       <p class="footer-copy">&copy; <span id="year"></span> Lucky Creative Arts.</p>

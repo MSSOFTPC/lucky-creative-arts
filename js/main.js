@@ -455,7 +455,104 @@ if (tagCards.length > 0) {
   });
 }
 
-// 13. Footer Year
+// 13. Hero Showreel Video Controls
+const heroVideo = document.getElementById('hero-showreel');
+const heroPlayBtn = document.getElementById('hero-video-toggle');
+const heroMuteBtn = document.getElementById('hero-mute-toggle');
+
+if (heroVideo && heroPlayBtn) {
+  heroPlayBtn.addEventListener('click', () => {
+    if (heroVideo.paused) {
+      heroVideo.play();
+      heroPlayBtn.textContent = 'Pause Reel';
+    } else {
+      heroVideo.pause();
+      heroPlayBtn.textContent = 'Play Reel';
+    }
+  });
+}
+
+if (heroVideo && heroMuteBtn) {
+  heroMuteBtn.addEventListener('click', () => {
+    heroVideo.muted = !heroVideo.muted;
+    heroMuteBtn.textContent = heroVideo.muted ? 'Unmute' : 'Mute';
+  });
+}
+
+// 14. Image Gallery Filtering & Native <dialog> Lightbox
+const photoFilterBtns = document.querySelectorAll('.photo-filter-chip');
+const photoTiles = Array.from(document.querySelectorAll('#photo-gallery-grid .photo-tile'));
+const photoDialog = document.getElementById('photo-dialog');
+const photoDialogImg = document.getElementById('photo-dialog-img');
+const photoDialogTitle = document.getElementById('photo-dialog-title');
+
+photoFilterBtns.forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const filter = btn.dataset.filter || 'all';
+    photoFilterBtns.forEach((b) => b.classList.toggle('is-active', b === btn));
+    photoTiles.forEach((tile) => {
+      tile.hidden = !(filter === 'all' || tile.dataset.category === filter);
+    });
+  });
+});
+
+if (photoDialog && photoDialogImg) {
+  photoTiles.forEach((tile) => {
+    tile.addEventListener('click', () => {
+      const img = tile.querySelector('img');
+      const title = tile.querySelector('figcaption span')?.textContent || 'Campaign Photo';
+      if (!img) return;
+      photoDialogImg.src = img.src;
+      photoDialogImg.alt = img.alt;
+      if (photoDialogTitle) photoDialogTitle.textContent = title;
+      photoDialog.showModal();
+    });
+  });
+
+  photoDialog.addEventListener('click', (e) => {
+    if (e.target === photoDialog) photoDialog.close();
+  });
+}
+
+// 15. YouTube Video Gallery Filtering & Native <dialog> Player
+const videoFilterBtns = document.querySelectorAll('.video-filter-chip');
+const videoCards = Array.from(document.querySelectorAll('#video-gallery-grid .video-card'));
+const videoDialog = document.getElementById('video-dialog');
+const videoDialogFrame = document.getElementById('video-dialog-frame');
+const videoDialogTitle = document.getElementById('video-dialog-title');
+
+videoFilterBtns.forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const filter = btn.dataset.filter || 'all';
+    videoFilterBtns.forEach((b) => b.classList.toggle('is-active', b === btn));
+    videoCards.forEach((card) => {
+      card.hidden = !(filter === 'all' || card.dataset.category === filter);
+    });
+  });
+});
+
+if (videoDialog && videoDialogFrame) {
+  document.querySelectorAll('.video-play-trigger').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const vid = btn.dataset.ytId;
+      const title = btn.dataset.ytTitle || 'YouTube Video';
+      if (!vid) return;
+      videoDialogFrame.src = `https://www.youtube.com/embed/${vid}?autoplay=1&rel=0`;
+      if (videoDialogTitle) videoDialogTitle.textContent = title;
+      videoDialog.showModal();
+    });
+  });
+
+  videoDialog.addEventListener('close', () => {
+    videoDialogFrame.src = '';
+  });
+
+  videoDialog.addEventListener('click', (e) => {
+    if (e.target === videoDialog) videoDialog.close();
+  });
+}
+
+// 16. Footer Year
 const yearEl = document.getElementById('year');
 if (yearEl) {
   yearEl.textContent = String(new Date().getFullYear());
