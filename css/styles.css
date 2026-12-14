@@ -2045,11 +2045,12 @@ a {
   color: #fff;
 }
 
-/* Clients Strip */
+/* Clients Logo Carousel */
 .clients-strip {
-  padding: 1.5rem;
+  padding: 1.5rem 0;
   border: 1px solid var(--ink);
   background: var(--paper-alt);
+  overflow: hidden;
 }
 
 .clients-strip-head {
@@ -2058,23 +2059,82 @@ a {
   justify-content: space-between;
   align-items: center;
   gap: 0.75rem;
-  margin-block-end: 1rem;
+  padding-inline: 1.5rem;
+  margin-block-end: 1.15rem;
 }
 
-.client-badges {
+.logo-carousel-viewport {
+  overflow: hidden;
+  border-block-start: 1px solid var(--rule);
+  padding-block: 1.1rem 0.25rem;
+}
+
+.logo-carousel-track {
   display: flex;
-  flex-wrap: wrap;
-  gap: 0.6rem;
+  align-items: center;
+  gap: 1.25rem;
+  width: max-content;
+  padding-inline: 1.25rem;
 }
 
-.client-badge {
-  padding: 0.45rem 0.9rem;
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes logo-marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+
+  .logo-carousel-track {
+    animation: logo-marquee 24s linear infinite;
+  }
+
+  .logo-carousel-viewport:hover .logo-carousel-track,
+  .logo-carousel-track.is-paused {
+    animation-play-state: paused;
+  }
+}
+
+.client-logo-card {
+  flex-shrink: 0;
+  min-inline-size: 10.5rem;
+  padding: 0.85rem 1.25rem;
   background: var(--surface);
-  border: 1px solid var(--rule-strong);
+  border: 1px solid var(--ink);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2rem;
+  text-align: center;
+  transition: transform 0.18s var(--ease-snappy), background-color 0.18s ease, color 0.18s ease;
+}
+
+.client-logo-card:hover {
+  transform: translateY(-3px);
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.client-logo-mark {
   font-family: var(--font-display);
-  font-size: 0.85rem;
-  font-weight: 700;
-  letter-spacing: 0.02em;
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.client-logo-sub {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--vermilion);
+}
+
+.client-logo-card:hover .client-logo-sub {
+  color: #ff7a64;
 }
 
 /* Infrastructure 3-Column Visual Cards */

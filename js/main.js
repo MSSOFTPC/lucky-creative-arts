@@ -151,21 +151,24 @@ if (matchMedia('(hover: hover) and (prefers-reduced-motion: no-preference)').mat
   });
 }
 
-// 7. Accessible Ticker Pause / Play Control (WCAG 2.2.2)
-const tickerBtn = document.getElementById('ticker-toggle');
-const tickerTrack = document.getElementById('ticker-track');
-if (tickerBtn && tickerTrack) {
-  const pauseLabel = tickerBtn.querySelector('.pause-label');
-  const playLabel = tickerBtn.querySelector('.play-label');
-
-  tickerBtn.addEventListener('click', () => {
-    const paused = tickerTrack.classList.toggle('is-paused');
+// 7. Accessible Ticker & Logo Carousel Pause / Play Controls (WCAG 2.2.2)
+function bindMarqueeToggle(btnId, trackId) {
+  const btn = document.getElementById(btnId);
+  const track = document.getElementById(trackId);
+  if (!btn || !track) return;
+  const pauseLabel = btn.querySelector('.pause-label');
+  const playLabel = btn.querySelector('.play-label');
+  btn.addEventListener('click', () => {
+    const paused = track.classList.toggle('is-paused');
     if (pauseLabel && playLabel) {
       pauseLabel.hidden = paused;
       playLabel.hidden = !paused;
     }
   });
 }
+
+bindMarqueeToggle('ticker-toggle', 'ticker-track');
+bindMarqueeToggle('logo-carousel-toggle', 'logo-carousel-track');
 
 // 8. Interactive Split Services Showcase (Filter + Live Preview Switcher)
 const filterButtons = document.querySelectorAll('.filter-chip');
