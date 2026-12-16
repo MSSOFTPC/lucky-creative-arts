@@ -170,73 +170,31 @@ function bindMarqueeToggle(btnId, trackId) {
 bindMarqueeToggle('ticker-toggle', 'ticker-track');
 bindMarqueeToggle('logo-carousel-toggle', 'logo-carousel-track');
 
-// 8. Interactive Split Services Showcase (Filter + Live Preview Switcher)
-const filterButtons = document.querySelectorAll('.filter-chip');
-const serviceRows = Array.from(document.querySelectorAll('#services-grid .service-row'));
-const previewImg = document.getElementById('preview-img');
-const previewTag = document.getElementById('preview-tag');
-const previewTitle = document.getElementById('preview-title');
-const previewDeliverables = document.getElementById('preview-deliverables');
-const previewCta = document.getElementById('preview-cta');
+// 8. Services Image-Card Grid Filtering & Brief Pre-selection
+const filterButtons = document.querySelectorAll('#services .filter-chip[data-filter]');
+const serviceCards = Array.from(document.querySelectorAll('#services-grid .service-card'));
 const serviceSelect = document.getElementById('service-select');
-
-function selectServiceRow(row) {
-  if (!row) return;
-  serviceRows.forEach((r) => r.classList.toggle('is-selected', r === row));
-
-  const title = row.querySelector('.row-title')?.textContent?.trim() || '';
-  const imgSrc = row.dataset.img;
-  const tag = row.dataset.tag || '';
-  const deliverables = row.dataset.deliverables || '';
-
-  if (previewTitle) previewTitle.textContent = title;
-  if (previewTag) previewTag.textContent = tag;
-  if (previewDeliverables) previewDeliverables.textContent = deliverables;
-
-  if (previewImg && imgSrc && !previewImg.getAttribute('src')?.endsWith(imgSrc)) {
-    previewImg.classList.add('is-swapping');
-    setTimeout(() => {
-      previewImg.src = imgSrc;
-      previewImg.alt = `${title} preview`;
-      previewImg.classList.remove('is-swapping');
-    }, 110);
-  }
-}
-
-serviceRows.forEach((row) => {
-  row.addEventListener('mouseenter', () => selectServiceRow(row));
-  row.addEventListener('focus', () => selectServiceRow(row));
-  row.addEventListener('click', () => selectServiceRow(row));
-});
-
-if (previewCta && serviceSelect) {
-  previewCta.addEventListener('click', () => {
-    const activeTitle = previewTitle?.textContent?.trim();
-    if (!activeTitle) return;
-    const matchOption = Array.from(serviceSelect.options).find((opt) => opt.value === activeTitle);
-    if (matchOption) {
-      serviceSelect.value = activeTitle;
-    }
-  });
-}
 
 filterButtons.forEach((btn) => {
   btn.addEventListener('click', () => {
     const filter = btn.dataset.filter;
     filterButtons.forEach((b) => b.classList.toggle('is-active', b === btn));
-
-    let firstVisible = null;
-    serviceRows.forEach((row) => {
-      const match = filter === 'all' || row.dataset.category === filter;
-      row.hidden = !match;
-      if (match && !firstVisible) firstVisible = row;
+    serviceCards.forEach((card) => {
+      card.hidden = !(filter === 'all' || card.dataset.category === filter);
     });
-
-    if (firstVisible) {
-      selectServiceRow(firstVisible);
-    }
   });
 });
+
+if (serviceSelect) {
+  document.querySelectorAll('.service-brief-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const targetService = btn.dataset.service;
+      if (!targetService) return;
+      const matchOption = Array.from(serviceSelect.options).find((opt) => opt.value === targetService);
+      if (matchOption) serviceSelect.value = targetService;
+    });
+  });
+}
 
 // 9. FAQ Expand All / Collapse All (Invoker Command + Click Fallback)
 const faqToggleAll = document.querySelector('[command="--toggle-all"]');
