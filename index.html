@@ -599,20 +599,20 @@
           </div>
         </div>
 
-        <div class="photo-gallery-grid" style="margin-block-end:2rem">
-          <figure class="photo-tile scroll-reveal">
+        <div class="photo-gallery-grid photo-gallery-grid--four" style="margin-block-end:2rem">
+          <figure class="photo-tile scroll-reveal" tabindex="0">
             <img src="assets/media/event-03.jpg" alt="Lamp lighting ceremony at Kisan Karwaan 2.0" loading="lazy" width="1280" height="800">
             <figcaption><span>Kisan Karwaan 2.0 Inauguration</span><span class="mono-label">EVENT</span></figcaption>
           </figure>
-          <figure class="photo-tile scroll-reveal">
+          <figure class="photo-tile scroll-reveal" tabindex="0">
             <img src="assets/media/event-04.jpg" alt="Packed auditorium of farmers at Zonal Kisan Mahasabha" loading="lazy" width="1280" height="800">
             <figcaption><span>Zonal Kisan Mahasabha</span><span class="mono-label">AUDITORIUM</span></figcaption>
           </figure>
-          <figure class="photo-tile scroll-reveal">
+          <figure class="photo-tile scroll-reveal" tabindex="0">
             <img src="assets/media/event-06.jpg" alt="Women farmers delegation at Kisan Karwaan 2.0" loading="lazy" width="1280" height="800">
             <figcaption><span>75 Districts Farmer Delegation</span><span class="mono-label">OUTREACH</span></figcaption>
           </figure>
-          <figure class="photo-tile scroll-reveal">
+          <figure class="photo-tile scroll-reveal" tabindex="0">
             <img src="assets/media/event-09.jpg" alt="Cultural performance on stage at Kisan Karwaan 2.0" loading="lazy" width="1280" height="800">
             <figcaption><span>Cultural Stage Production</span><span class="mono-label">STAGE</span></figcaption>
           </figure>
@@ -620,10 +620,10 @@
 
         <div class="video-grid">
           <article class="video-card scroll-reveal">
-            <a class="video-thumb-btn" href="videos.html">
+            <button type="button" class="video-thumb-btn video-play-trigger" data-yt-id="16QzGqnSVrQ" data-yt-title="बाग़बान की रसोई | Episode 03 | Bagwan Ki Rasoi">
               <img src="https://i.ytimg.com/vi/16QzGqnSVrQ/hqdefault.jpg" alt="Bagwan Ki Rasoi Episode 03 DD Kisan" loading="lazy" width="480" height="360">
               <span class="play-badge" aria-hidden="true">&#9654;</span>
-            </a>
+            </button>
             <div class="video-body">
               <span class="mono-label">DD KISAN</span>
               <h3>बाग़बान की रसोई | Episode 03 | Bagwan Ki Rasoi</h3>
@@ -632,10 +632,10 @@
           </article>
 
           <article class="video-card scroll-reveal">
-            <a class="video-thumb-btn" href="videos.html">
+            <button type="button" class="video-thumb-btn video-play-trigger" data-yt-id="OUmHBEeaQbo" data-yt-title="CSR Short Film NABARD Sravasti Uttar Pradesh">
               <img src="https://i.ytimg.com/vi/OUmHBEeaQbo/hqdefault.jpg" alt="CSR Short Film NABARD Sravasti Uttar Pradesh" loading="lazy" width="480" height="360">
               <span class="play-badge" aria-hidden="true">&#9654;</span>
-            </a>
+            </button>
             <div class="video-body">
               <span class="mono-label">CSR SHORT FILM</span>
               <h3>CSR Short Film "NABARD" Sravasti Uttar Pradesh</h3>
@@ -644,10 +644,10 @@
           </article>
 
           <article class="video-card scroll-reveal">
-            <a class="video-thumb-btn" href="videos.html">
+            <button type="button" class="video-thumb-btn video-play-trigger" data-yt-id="fTCKXI-WcH0" data-yt-title="संस्कृति मंत्रालय &amp; India Today Group — Azadi Ka Amrit Mahotsav">
               <img src="https://i.ytimg.com/vi/fTCKXI-WcH0/hqdefault.jpg" alt="Ministry of Culture and India Today Group AajTak" loading="lazy" width="480" height="360">
               <span class="play-badge" aria-hidden="true">&#9654;</span>
-            </a>
+            </button>
             <div class="video-body">
               <span class="mono-label">INDIA TODAY / AAJTAK</span>
               <h3>संस्कृति मंत्रालय &amp; India Today Group — Azadi Ka Amrit Mahotsav</h3>
@@ -895,6 +895,30 @@
       </div>
     </section>
   </main>
+
+  <dialog id="photo-dialog" class="media-dialog" aria-labelledby="photo-dialog-title">
+    <div class="dialog-bar">
+      <h2 id="photo-dialog-title" class="dialog-title">Campaign Photo</h2>
+      <form method="dialog">
+        <button type="submit" class="dialog-close">Close [ESC]</button>
+      </form>
+    </div>
+    <div class="dialog-stage">
+      <img id="photo-dialog-img" src="" alt="">
+    </div>
+  </dialog>
+
+  <dialog id="video-dialog" class="media-dialog" aria-labelledby="video-dialog-title">
+    <div class="dialog-bar">
+      <h2 id="video-dialog-title" class="dialog-title">YouTube Player</h2>
+      <form method="dialog">
+        <button type="submit" class="dialog-close">Close [ESC]</button>
+      </form>
+    </div>
+    <div class="dialog-stage">
+      <iframe id="video-dialog-frame" src="" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </dialog>
 
   <footer class="site-footer">
     <div class="container footer-inner">

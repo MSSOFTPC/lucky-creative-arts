@@ -440,9 +440,9 @@ if (heroVideo && heroMuteBtn) {
   });
 }
 
-// 14. Image Gallery Filtering & Native <dialog> Lightbox
+// 14. Image Gallery Filtering & Native <dialog> Lightbox (works on Home & Gallery page)
 const photoFilterBtns = document.querySelectorAll('.photo-filter-chip');
-const photoTiles = Array.from(document.querySelectorAll('#photo-gallery-grid .photo-tile'));
+const photoTiles = Array.from(document.querySelectorAll('.photo-tile'));
 const photoDialog = document.getElementById('photo-dialog');
 const photoDialogImg = document.getElementById('photo-dialog-img');
 const photoDialogTitle = document.getElementById('photo-dialog-title');
@@ -459,7 +459,7 @@ photoFilterBtns.forEach((btn) => {
 
 if (photoDialog && photoDialogImg) {
   photoTiles.forEach((tile) => {
-    tile.addEventListener('click', () => {
+    const openTile = () => {
       const img = tile.querySelector('img');
       const title = tile.querySelector('figcaption span')?.textContent || 'Campaign Photo';
       if (!img) return;
@@ -467,6 +467,13 @@ if (photoDialog && photoDialogImg) {
       photoDialogImg.alt = img.alt;
       if (photoDialogTitle) photoDialogTitle.textContent = title;
       photoDialog.showModal();
+    };
+    tile.addEventListener('click', openTile);
+    tile.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        openTile();
+      }
     });
   });
 
