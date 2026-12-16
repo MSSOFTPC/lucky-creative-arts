@@ -416,27 +416,25 @@ if (tagCards.length > 0) {
   });
 }
 
-// 13. Hero Showreel Video Controls
-const heroVideo = document.getElementById('hero-showreel');
-const heroPlayBtn = document.getElementById('hero-video-toggle');
-const heroMuteBtn = document.getElementById('hero-mute-toggle');
+// 13. Studio Showreel Modal (Hero Play Buttons)
+const showreelDialog = document.getElementById('showreel-dialog');
+const showreelModalVideo = document.getElementById('showreel-modal-video');
+const openShowreelBtns = document.querySelectorAll('#open-showreel-btn, #open-showreel-card-btn');
 
-if (heroVideo && heroPlayBtn) {
-  heroPlayBtn.addEventListener('click', () => {
-    if (heroVideo.paused) {
-      heroVideo.play();
-      heroPlayBtn.textContent = 'Pause Reel';
-    } else {
-      heroVideo.pause();
-      heroPlayBtn.textContent = 'Play Reel';
-    }
+if (showreelDialog && showreelModalVideo) {
+  openShowreelBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      showreelDialog.showModal();
+      showreelModalVideo.play().catch(() => {});
+    });
   });
-}
 
-if (heroVideo && heroMuteBtn) {
-  heroMuteBtn.addEventListener('click', () => {
-    heroVideo.muted = !heroVideo.muted;
-    heroMuteBtn.textContent = heroVideo.muted ? 'Unmute' : 'Mute';
+  showreelDialog.addEventListener('close', () => {
+    showreelModalVideo.pause();
+  });
+
+  showreelDialog.addEventListener('click', (e) => {
+    if (e.target === showreelDialog) showreelDialog.close();
   });
 }
 

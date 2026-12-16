@@ -55,11 +55,17 @@
   </header>
 
   <main id="main-content">
-    <!-- Visual Hero with Live Showreel Video -->
-    <section class="hero" id="top" aria-labelledby="hero-heading">
+    <!-- Cinematic Visual Hero -->
+    <section class="hero hero--cinema" id="top" aria-labelledby="hero-heading">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="assets/images/hero-studio.jpg" alt="" fetchpriority="high" width="1920" height="1080">
+        <div class="hero-bg-scrim"></div>
+      </div>
+
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="mono-kicker clip-reveal" style="--d: 40ms">
+          <p class="hero-kicker clip-reveal" style="--d: 40ms">
+            <span class="kicker-dot" aria-hidden="true"></span>
             FILMS &bull; RURAL &amp; AGRI &bull; 360° COMMUNICATION
           </p>
 
@@ -73,51 +79,42 @@
           </p>
 
           <div class="hero-actions clip-reveal" style="--d: 270ms">
-            <a href="videos.html" class="btn btn-primary magnetic">
-              <span>Watch Video Gallery</span>
-              <span class="btn-arrow" aria-hidden="true">&rarr;</span>
-            </a>
-            <a href="gallery.html" class="btn btn-secondary">Image Gallery</a>
-            <a href="team.html" class="btn btn-secondary">Our Team</a>
+            <button type="button" id="open-showreel-btn" class="btn btn-hero-primary magnetic">
+              <span>Watch Showreel</span>
+              <span aria-hidden="true">&#9654;</span>
+            </button>
+            <a href="#services" class="btn btn-hero-ghost">Explore 10 Services &rarr;</a>
+            <a href="videos.html" class="btn btn-hero-ghost">YouTube Gallery</a>
           </div>
         </div>
 
-        <figure class="hero-figure clip-reveal" style="--d: 140ms">
-          <div class="hero-img-wrap">
-            <div class="hero-video-controls">
-              <button type="button" id="hero-video-toggle" class="video-ctrl-btn">Pause Reel</button>
-              <button type="button" id="hero-mute-toggle" class="video-ctrl-btn">Unmute</button>
-            </div>
-            <video
-              id="hero-showreel"
-              autoplay
-              muted
-              loop
-              playsinline
-              poster="assets/images/hero-studio.jpg"
-              width="1280"
-              height="720"
+        <div class="hero-visual-stack clip-reveal" style="--d: 140ms">
+          <div class="hero-main-frame">
+            <img
+              src="assets/media/unit-camera.jpg"
+              alt="Lucky Creative Arts cinema camera rig and film production unit"
+              width="1154"
+              height="1055"
             >
-              <source src="assets/media/showreel.mp4" type="video/mp4">
-            </video>
-            <div class="rotating-stamp" aria-hidden="true">
-              <svg viewBox="0 0 120 120" width="92" height="92">
-                <defs>
-                  <path id="stamp-circle" d="M 60, 60 m -42, 0 a 42,42 0 1,1 84,0 a 42,42 0 1,1 -84,0" />
-                </defs>
-                <circle cx="60" cy="60" r="56" fill="#121110" />
-                <text fill="#F4F1EA" font-family="IBM Plex Mono, monospace" font-size="8.4" font-weight="600" letter-spacing="1.4">
-                  <textPath href="#stamp-circle">LUCKY CREATIVE ARTS • 360° STUDIO • </textPath>
-                </text>
-                <circle cx="60" cy="60" r="7" fill="#D9381E" />
-              </svg>
-            </div>
+            <button type="button" class="hero-play-overlay" id="open-showreel-card-btn" aria-label="Play Lucky Creative Arts Showreel">
+              <span class="play-ring" aria-hidden="true">&#9654;</span>
+              <span class="play-text">PLAY STUDIO REEL</span>
+            </button>
           </div>
-          <figcaption class="hero-caption">
-            <span class="mono-label">SHOWREEL // PRODUCTION &amp; FIELD UNIT</span>
-            <span>Arri / Sony FS7 / Drone / Multi-Cam Events</span>
-          </figcaption>
-        </figure>
+
+          <figure class="hero-float-card hero-float-left">
+            <img src="assets/media/event-06.jpg" alt="Kisan Karwaan 2.0 farmer delegation" width="400" height="260">
+            <figcaption>
+              <strong>Kisan Karwaan 2.0</strong>
+              <span>75 Districts Field Rollout</span>
+            </figcaption>
+          </figure>
+
+          <div class="hero-float-card hero-float-right">
+            <span class="float-num">10+ YRS</span>
+            <span class="float-sub">DD Kisan &bull; OTT &bull; TVC</span>
+          </div>
+        </div>
       </div>
 
       <div class="container hero-strip">
@@ -917,6 +914,20 @@
     </div>
     <div class="dialog-stage">
       <iframe id="video-dialog-frame" src="" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </dialog>
+
+  <dialog id="showreel-dialog" class="media-dialog" aria-labelledby="showreel-dialog-title">
+    <div class="dialog-bar">
+      <h2 id="showreel-dialog-title" class="dialog-title">Lucky Creative Arts — Studio Showreel</h2>
+      <form method="dialog">
+        <button type="submit" class="dialog-close">Close [ESC]</button>
+      </form>
+    </div>
+    <div class="dialog-stage">
+      <video id="showreel-modal-video" controls playsinline style="width:100%;max-height:78dvh;background:#000;display:block;">
+        <source src="assets/media/showreel.mp4" type="video/mp4">
+      </video>
     </div>
   </dialog>
 
