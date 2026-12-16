@@ -2098,15 +2098,16 @@ a {
 }
 
 .client-logo-card {
-  flex-shrink: 0;
-  inline-size: 8.75rem;
-  block-size: 7rem;
-  padding: 0.55rem;
+  flex: 0 0 8.5rem;
+  width: 8.5rem;
+  height: 6.75rem;
+  padding: 0.5rem;
   background: var(--surface);
   border: 1px solid var(--ink);
   display: flex;
   align-items: center;
   justify-content: center;
+  overflow: hidden;
   transition: transform 0.18s var(--ease-snappy), box-shadow 0.18s var(--ease-snappy);
 }
 
@@ -2116,8 +2117,10 @@ a {
 }
 
 .client-logo-card img {
-  width: 100%;
-  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
   object-fit: contain;
   display: block;
 }
@@ -2139,22 +2142,86 @@ a {
 .infra-card {
   border: 1px solid var(--ink);
   background: var(--surface);
-  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: transform 0.2s var(--ease-snappy), box-shadow 0.2s var(--ease-snappy);
+}
+
+.infra-card:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 6px 6px 0 var(--ink);
+}
+
+.infra-media {
+  position: relative;
+  overflow: hidden;
+  border-block-end: 1px solid var(--ink);
+  background: var(--ink);
+}
+
+.infra-media img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.45s var(--ease-snappy);
+}
+
+.infra-card:hover .infra-media img {
+  transform: scale(1.05);
+}
+
+.infra-badge {
+  position: absolute;
+  inset-block-end: 0.65rem;
+  inset-inline-start: 0.65rem;
+  padding: 0.25rem 0.6rem;
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+
+.infra-body {
+  padding: 1.35rem;
   display: flex;
   flex-direction: column;
   gap: 0.6rem;
+  flex: 1;
 }
 
-.infra-card h3 {
+.infra-body h3 {
   margin: 0;
   font-family: var(--font-display);
-  font-size: 1.15rem;
+  font-size: 1.25rem;
 }
 
-.infra-card p {
+.infra-body p {
   margin: 0;
-  font-size: 0.9rem;
+  font-size: 0.92rem;
   color: var(--ink-muted);
+}
+
+.infra-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-block-start: auto;
+  padding-block-start: 0.65rem;
+  border-block-start: 1px solid var(--rule);
+}
+
+.infra-tags span {
+  padding: 0.2rem 0.5rem;
+  background: var(--paper);
+  border: 1px solid var(--rule-strong);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--ink);
 }
 
 /* Team Cards with Portraits */
