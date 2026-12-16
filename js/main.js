@@ -1,6 +1,10 @@
+import { mountIndiaMaps } from './india-map.js';
+
 // ==========================================================================
 // Lucky Creative Arts — Kinetic Interactions, Preview Switcher & Navigation
 // ==========================================================================
+
+mountIndiaMaps();
 
 // 1. Popover Polyfill (Conditional Feature Detection)
 if (!Object.hasOwn(HTMLElement.prototype, 'popover')) {

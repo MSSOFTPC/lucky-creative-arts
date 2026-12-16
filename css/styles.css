@@ -2197,11 +2197,69 @@ a {
   }
 }
 
+.india-map-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.india-map-mount {
+  width: 100%;
+  max-inline-size: 270px;
+}
+
 .india-map-svg {
   width: 100%;
-  max-inline-size: 240px;
-  margin-inline: auto;
   height: auto;
+  display: block;
+}
+
+.india-state {
+  fill: #eae5da;
+  stroke: #121110;
+  stroke-width: 1.25;
+  stroke-linejoin: round;
+  transition: fill 0.16s ease;
+  cursor: pointer;
+}
+
+.india-state.is-active {
+  fill: #f0a899;
+}
+
+.india-state.is-hub {
+  fill: #d9381e;
+}
+
+.india-state:hover,
+.india-state.is-hovered {
+  fill: #121110;
+}
+
+.hq-pulse {
+  fill: none;
+  stroke: #ffffff;
+  stroke-width: 2;
+  opacity: 0.85;
+  pointer-events: none;
+}
+
+.hq-pin {
+  fill: #ffffff;
+  stroke: #121110;
+  stroke-width: 2;
+  pointer-events: none;
+}
+
+.map-readout {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--vermilion);
+  font-weight: 600;
+  text-align: center;
+  min-block-size: 1.2em;
 }
 
 .state-chip-list {
