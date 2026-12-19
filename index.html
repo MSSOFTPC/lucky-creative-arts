@@ -9,11 +9,17 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+  <div id="page-curtain" class="page-curtain" aria-hidden="true">
+    <div class="page-curtain-inner">
+      <span class="page-curtain-title">Lucky Creative Arts</span>
+      <span class="page-curtain-sub">You Dream, We Create</span>
+    </div>
+  </div>
   <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
@@ -61,7 +67,8 @@
         <div>
           <p class="mono-kicker">CREATIVE PRODUCTION &bull; RURAL &amp; URBAN 360°</p>
           <h1 id="hero-heading" class="hero-title anime-hero-title">
-            A Creative Agency Built For The <span class="hl-yellow">Here &amp; Now.</span>
+            <span class="line-mask"><span class="word-reveal">A Creative Agency</span></span><br>
+            <span class="line-mask"><span class="word-reveal">Built For The <span class="hl-yellow serif-it">Here &amp; Now.</span></span></span>
           </h1>
           <p class="hero-lead anime-fade">
             From DD Kisan documentaries and Kisan Karwaan mega-events to TV commercials, branding, and grassroots activations — You Dream, We Create.
@@ -96,8 +103,8 @@
         <div class="section-header" style="margin-block-end: 2rem;">
           <div>
             <p class="mono-kicker">TRUSTED BY MEDIA, GOVT &amp; BRANDS</p>
-            <h2 id="clients-heading" class="section-title" style="font-size: clamp(1.6rem, 3vw, 2.5rem);">
-              We Have Helped Build Some Of The <span class="hl-yellow">Best Brands.</span>
+            <h2 id="clients-heading" class="section-title reveal-up" style="font-size: clamp(1.6rem, 3vw, 2.5rem);">
+              We Have Helped Build Some Of The <span class="hl-yellow serif-it">Best Brands.</span>
             </h2>
           </div>
           <div class="swiper-controls">
@@ -135,7 +142,7 @@
         <div class="section-header">
           <div>
             <p class="mono-kicker">FEATURED PRODUCTIONS &amp; CAMPAIGNS</p>
-            <h2 id="work-heading" class="section-title">Stories That Move <span class="hl-yellow">Millions.</span></h2>
+            <h2 id="work-heading" class="section-title reveal-up">Stories That Move <span class="hl-yellow serif-it">Millions.</span></h2>
           </div>
           <div style="display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap">
             <div class="swiper-controls">
@@ -332,7 +339,7 @@
         <div class="section-header">
           <div>
             <p class="mono-kicker">OUR SERVICES (01 — 10)</p>
-            <h2 id="services-heading" class="section-title">Ten disciplines <span class="hl-yellow">under one roof.</span></h2>
+            <h2 id="services-heading" class="section-title reveal-up">Ten disciplines <span class="hl-yellow serif-it">under one roof.</span></h2>
           </div>
 
           <div class="filter-bar" role="group" aria-label="Filter services by category">
@@ -539,7 +546,7 @@
         <div class="section-header">
           <div>
             <p class="mono-kicker">LEADERSHIP &amp; CREATIVE TEAM</p>
-            <h2 id="team-heading" class="section-title">The storytellers <span class="hl-yellow">behind the lens.</span></h2>
+            <h2 id="team-heading" class="section-title reveal-up">The storytellers <span class="hl-yellow serif-it">behind the lens.</span></h2>
           </div>
           <a href="team.html" class="btn btn-secondary">Full Team &amp; Expertise &rarr;</a>
         </div>
@@ -660,7 +667,7 @@
         <div class="faq-header">
           <div>
             <p class="mono-kicker">FREQUENTLY ASKED QUESTIONS</p>
-            <h2 id="faq-heading" class="section-title">Everything you <span class="hl-yellow">need to know.</span></h2>
+            <h2 id="faq-heading" class="section-title reveal-up">Everything you <span class="hl-yellow serif-it">need to know.</span></h2>
           </div>
           <button type="button" class="btn btn-secondary faq-toggle-all" commandfor="faq-accordion" command="--toggle-all" aria-expanded="false">
             <span class="expand">Expand all</span>

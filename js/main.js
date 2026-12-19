@@ -37,28 +37,92 @@ if (window.Lenis && !prefersReducedMotion) {
   });
 }
 
-// 2. Anime.js Kinetic Hero Entrance (matching humourme.in)
+// 2. Fast Page-Load Curtain + Anime.js Kinetic Hero & Scroll-Triggered Effects
+const curtain = document.getElementById('page-curtain');
 if (window.anime && !prefersReducedMotion) {
-  const heroTitle = document.querySelector('.anime-hero-title');
-  if (heroTitle) {
-    window.anime
-      .timeline({ loop: false })
-      .add({
-        targets: '.anime-hero-title',
-        translateY: [28, 0],
-        opacity: [0, 1],
-        easing: 'easeOutExpo',
-        duration: 750,
-      })
-      .add({
-        targets: '.anime-fade',
-        translateY: [20, 0],
+  const tl = window.anime.timeline({ loop: false });
+
+  if (curtain) {
+    tl.add({
+      targets: curtain,
+      translateY: ['0%', '-100%'],
+      easing: 'easeInOutExpo',
+      duration: 620,
+      delay: 140,
+      complete: () => {
+        curtain.style.display = 'none';
+      },
+    });
+  }
+
+  if (document.querySelector('.word-reveal')) {
+    tl.add({
+      targets: '.word-reveal',
+      translateY: ['115%', '0%'],
+      easing: 'easeOutExpo',
+      duration: 700,
+      delay: (el, i) => 90 * i,
+      offset: curtain ? '-=260' : 0,
+    }).add({
+      targets: '.anime-fade',
+      translateY: [22, 0],
+      opacity: [0, 1],
+      easing: 'easeOutExpo',
+      duration: 620,
+      delay: (el, i) => 75 * i,
+      offset: '-=480',
+    });
+  }
+
+  // Scroll-triggered reveals for headings, cards, and graph bars
+  const scrollTargets = document.querySelectorAll(
+    '.reveal-up, .service-card, .infra-card, .team-card, .blog-card, .photo-tile, .graph-card'
+  );
+  scrollTargets.forEach((el) => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(26px)';
+  });
+
+  const scrollObs = new IntersectionObserver(
+    (entries, obs) => {
+      const visible = entries.filter((e) => e.isIntersecting).map((e) => e.target);
+      if (visible.length === 0) return;
+      visible.forEach((el) => obs.unobserve(el));
+
+      window.anime({
+        targets: visible,
+        translateY: [26, 0],
         opacity: [0, 1],
         easing: 'easeOutExpo',
         duration: 650,
-        delay: (el, i) => 70 * i,
-        offset: '-=500',
+        delay: (el, i) => Math.min(i * 65, 320),
       });
+    },
+    { threshold: 0.1 }
+  );
+  scrollTargets.forEach((el) => scrollObs.observe(el));
+} else if (curtain) {
+  curtain.style.display = 'none';
+}
+
+// Animate graph bars when scrolled into view
+const barFills = document.querySelectorAll('.bar-fill');
+if (barFills.length > 0) {
+  if (prefersReducedMotion) {
+    barFills.forEach((b) => b.classList.add('is-animated'));
+  } else {
+    const barObs = new IntersectionObserver(
+      (entries, obs) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-animated');
+            obs.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.25 }
+    );
+    barFills.forEach((b) => barObs.observe(b));
   }
 }
 

@@ -20,9 +20,10 @@
   --rule-dark: rgba(255, 255, 255, 0.14);
   --rule-light: rgba(0, 0, 0, 0.14);
 
-  --font-display: 'Syne', 'Space Grotesk', system-ui, sans-serif;
-  --font-sans: 'Plus Jakarta Sans', 'DM Sans', system-ui, -apple-system, sans-serif;
-  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'Space Mono', ui-monospace, monospace;
 
   --radius-pill: 999px;
   --radius-md: 12px;
@@ -375,6 +376,94 @@ a {
 
 .hl-yellow {
   color: var(--yellow);
+}
+
+.serif-it {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+/* ==========================================================================
+   Fast Page-Load Curtain & Scroll Reveal States
+   ========================================================================== */
+
+.page-curtain {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  background: var(--bg-yellow);
+  color: var(--text-dark);
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  transform: translateY(0);
+}
+
+.page-curtain-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  text-align: center;
+}
+
+.page-curtain-title {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(1.5rem, 3.5vw, 2.5rem);
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+}
+
+.page-curtain-sub {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-curtain {
+    display: none;
+  }
+}
+
+.line-mask {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+}
+
+.word-reveal {
+  display: inline-block;
+}
+
+.reveal-up,
+.reveal-card {
+  will-change: transform, opacity;
+}
+
+.bar-fill {
+  block-size: 100%;
+  inline-size: var(--val, 50%);
+  background: var(--text-dark);
+  border-radius: 999px;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.85s var(--ease-snappy);
+}
+
+.bar-fill.is-animated {
+  transform: scaleX(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bar-fill {
+    transform: scaleX(1);
+  }
 }
 
 .hl-black-box {
@@ -804,13 +893,6 @@ a {
   border-radius: 999px;
   background: #ececec;
   overflow: hidden;
-}
-
-.bar-fill {
-  block-size: 100%;
-  inline-size: var(--val, 50%);
-  background: var(--text-dark);
-  border-radius: 999px;
 }
 
 .bar-item:first-child .bar-fill {
