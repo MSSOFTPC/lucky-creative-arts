@@ -441,6 +441,113 @@ a {
   display: inline-block;
 }
 
+/* Cycling Hero Headlines (humourme.in style) */
+.headline-cycle {
+  position: relative;
+  min-block-size: clamp(6.5rem, 13vw, 11.5rem);
+  margin-block-end: 1.25rem;
+}
+
+.headline_text {
+  display: none;
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(2.85rem, 6.2vw, 5.25rem);
+  line-height: 0.96;
+  letter-spacing: -0.04em;
+}
+
+.headline_text.active {
+  display: block;
+}
+
+/* Hover-Reveal Content Cards (Minimal by default, reveals on hover) */
+.hover-reveal-card {
+  position: relative;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--rule-dark);
+  background: var(--bg-dark-card);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.hover-reveal-card[hidden] {
+  display: none;
+}
+
+.hover-reveal-media {
+  position: relative;
+  overflow: hidden;
+  background: #000;
+  aspect-ratio: 16 / 11;
+}
+
+.hover-reveal-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.55s var(--ease-snappy), filter 0.35s ease;
+}
+
+.hover-reveal-card:hover .hover-reveal-media img,
+.hover-reveal-card:focus-within .hover-reveal-media img {
+  transform: scale(1.07);
+  filter: brightness(0.45);
+}
+
+.hover-reveal-overlay {
+  position: absolute;
+  inset: 0;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 0.65rem;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.88) 100%);
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.28s var(--ease-snappy), transform 0.32s var(--ease-snappy);
+}
+
+.hover-reveal-card:hover .hover-reveal-overlay,
+.hover-reveal-card:focus-within .hover-reveal-overlay {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hover-reveal-overlay p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.hover-reveal-foot {
+  padding: 1rem 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  border-block-start: 1px solid var(--rule-dark);
+}
+
+.hover-reveal-foot h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  line-height: 1.25;
+}
+
+.hover-reveal-num {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--yellow);
+  flex-shrink: 0;
+}
+
 .reveal-up,
 .reveal-card {
   will-change: transform, opacity;
