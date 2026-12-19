@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Lucky Creative Arts — You Dream, We Create</title>
   <meta name="description" content="Lucky Creative Arts: Creative Production, Ad Films, Documentaries, Rural &amp; Agri Marketing, and 360° Communication Agency led by Mohit Saini.">
-  <meta name="theme-color" content="#F4F1EA">
+  <meta name="theme-color" content="#000000">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -22,9 +22,9 @@
     <div class="header-inner">
       <a class="site-logo" href="#top" aria-label="Lucky Creative Arts — Home">
         <svg class="brand-mark" width="34" height="34" viewBox="0 0 34 34" fill="none" aria-hidden="true">
-          <rect width="34" height="34" fill="#121110" />
-          <path d="M9.5 8.5V24.5H19" stroke="#F4F1EA" stroke-width="2.8" stroke-linecap="square" />
-          <rect x="21" y="8.5" width="4.5" height="4.5" fill="#D9381E" />
+          <rect width="34" height="34" rx="6" fill="#FFE607" />
+          <path d="M9.5 8.5V24.5H19" stroke="#000000" stroke-width="3" stroke-linecap="square" />
+          <rect x="21" y="8.5" width="4.5" height="4.5" fill="#000000" />
         </svg>
         <span class="brand-text">
           <span class="brand-name">Lucky Creative Arts</span>
@@ -42,221 +42,269 @@
         </button>
 
         <ul id="site-menu" class="site-menu" popover="auto">
-          <li><a href="#impact">Impact</a></li>
+          <li><a href="#work">Work</a></li>
           <li><a href="#services">Services</a></li>
           <li><a href="team.html">Team</a></li>
           <li><a href="gallery.html">Gallery</a></li>
           <li><a href="videos.html">Videos</a></li>
           <li><a href="blog/index.html">Journal</a></li>
-          <li><a class="nav-cta" href="#contact">Start a Brief &nearr;</a></li>
+          <li><a class="nav-cta" href="#contact">Get in Touch &nearr;</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main id="main-content">
-    <!-- Cinematic Visual Hero -->
-    <section class="hero hero--cinema" id="top" aria-labelledby="hero-heading">
-      <div class="hero-bg" aria-hidden="true">
-        <img src="assets/images/hero-studio.jpg" alt="" fetchpriority="high" width="1920" height="1080">
-        <div class="hero-bg-scrim"></div>
-      </div>
-
+    <!-- 1. Statement Hero (Black #000 + Electric Yellow #FFE607) -->
+    <section class="hero-agency band-dark" id="top" aria-labelledby="hero-heading">
       <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="hero-kicker clip-reveal" style="--d: 40ms">
-            <span class="kicker-dot" aria-hidden="true"></span>
-            FILMS &bull; RURAL &amp; AGRI &bull; 360° COMMUNICATION
-          </p>
-
-          <h1 id="hero-heading" class="hero-title">
-            <span class="line-mask"><span class="line-inner" style="--d: 80ms">You Dream,</span></span>
-            <span class="line-mask"><span class="line-inner line-accent" style="--d: 150ms">We Create.</span></span>
+        <div>
+          <p class="mono-kicker">CREATIVE PRODUCTION &bull; RURAL &amp; URBAN 360°</p>
+          <h1 id="hero-heading" class="hero-title anime-hero-title">
+            A Creative Agency Built For The <span class="hl-yellow">Here &amp; Now.</span>
           </h1>
-
-          <p class="hero-lead clip-reveal" style="--d: 210ms">
-            From DD Kisan documentaries and Kisan Tak — Kisan Karwaan mega-events to TV commercials, branding, and grassroots activations across India.
+          <p class="hero-lead anime-fade">
+            From DD Kisan documentaries and Kisan Karwaan mega-events to TV commercials, branding, and grassroots activations — You Dream, We Create.
           </p>
-
-          <div class="hero-actions clip-reveal" style="--d: 270ms">
-            <button type="button" id="open-showreel-btn" class="btn btn-hero-primary magnetic">
+          <div class="hero-actions anime-fade">
+            <button type="button" id="open-showreel-btn" class="btn btn-primary">
               <span>Watch Showreel</span>
               <span aria-hidden="true">&#9654;</span>
             </button>
-            <a href="#services" class="btn btn-hero-ghost">Explore 10 Services &rarr;</a>
-            <a href="videos.html" class="btn btn-hero-ghost">YouTube Gallery</a>
+            <a href="#services" class="btn btn-secondary">Explore 10 Services</a>
+            <a href="videos.html" class="btn btn-secondary">Video Gallery</a>
           </div>
         </div>
 
-        <div class="hero-visual-stack clip-reveal" style="--d: 140ms">
-          <div class="hero-main-frame">
-            <img
-              src="assets/media/unit-camera.jpg"
-              alt="Lucky Creative Arts cinema camera rig and film production unit"
-              width="1154"
-              height="1055"
-            >
-            <button type="button" class="hero-play-overlay" id="open-showreel-card-btn" aria-label="Play Lucky Creative Arts Showreel">
-              <span class="play-ring" aria-hidden="true">&#9654;</span>
-              <span class="play-text">PLAY STUDIO REEL</span>
-            </button>
+        <div class="hero-reel-card anime-fade">
+          <img src="assets/media/unit-camera.jpg" alt="Lucky Creative Arts cinema camera and production unit" width="1154" height="1055">
+          <button type="button" class="hero-play-overlay" id="open-showreel-card-btn" aria-label="Play Lucky Creative Arts Showreel">
+            <span class="play-ring" aria-hidden="true">&#9654;</span>
+            <span class="play-text">PLAY STUDIO SHOWREEL</span>
+          </button>
+          <div class="hero-reel-bar">
+            <span>ARRI / RED / SONY FS7 / DRONE</span>
+            <span>00:44 REEL</span>
           </div>
-
-          <figure class="hero-float-card hero-float-left">
-            <img src="assets/media/event-06.jpg" alt="Kisan Karwaan 2.0 farmer delegation" width="400" height="260">
-            <figcaption>
-              <strong>Kisan Karwaan 2.0</strong>
-              <span>75 Districts Field Rollout</span>
-            </figcaption>
-          </figure>
-
-          <div class="hero-float-card hero-float-right">
-            <span class="float-num">10+ YRS</span>
-            <span class="float-sub">DD Kisan &bull; OTT &bull; TVC</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="container hero-strip">
-        <div class="strip-item">
-          <span class="mono-label">01 / EXPERIENCE</span>
-          <strong><span class="count-up" data-target="10">10</span>+ Years Industry Craft</strong>
-        </div>
-        <div class="strip-item">
-          <span class="mono-label">02 / VERTICALS</span>
-          <strong><span class="count-up" data-target="10">10</span> Integrated Disciplines</strong>
-        </div>
-        <div class="strip-item">
-          <span class="mono-label">03 / FOOTPRINT</span>
-          <strong><span class="count-up" data-target="25">25</span>+ Districts &amp; Pan-India</strong>
-        </div>
-        <div class="strip-item">
-          <span class="mono-label">04 / WORKFLOW</span>
-          <strong><span class="count-up" data-target="360">360</span>° Concept to Ground</strong>
         </div>
       </div>
     </section>
 
-    <!-- Pauseable Kinetic Ticker -->
-    <section class="ticker-band" aria-label="Agency capabilities ticker">
-      <button type="button" id="ticker-toggle" class="ticker-pause-btn">
-        <span class="pause-label">Pause</span>
-        <span class="play-label" hidden>Play</span>
-      </button>
-      <div class="ticker-viewport">
-        <div class="ticker-track" id="ticker-track">
-          <span>DD KISAN DOCUMENTARIES</span>
-          <span class="sep" aria-hidden="true">/</span>
-          <span>KISAN KARWAAN MEGA EVENTS</span>
-          <span class="sep" aria-hidden="true">/</span>
-          <span>AD FILMS &amp; TVCS</span>
-          <span class="sep" aria-hidden="true">/</span>
-          <span>RURAL &amp; AGRI MARKETING</span>
-          <span class="sep" aria-hidden="true">/</span>
-          <span>FMCG BRAND ACTIVATION</span>
-          <span class="sep" aria-hidden="true">/</span>
-          <span>IEC &amp; BCC OUTREACH</span>
-          <span class="sep" aria-hidden="true">/</span>
-          <span>OUTDOOR &amp; TRANSIT BRANDING</span>
-          <span class="sep" aria-hidden="true">/</span>
-          <span aria-hidden="true">DD KISAN DOCUMENTARIES</span>
-          <span class="sep" aria-hidden="true">/</span>
-          <span aria-hidden="true">KISAN KARWAAN MEGA EVENTS</span>
-          <span class="sep" aria-hidden="true">/</span>
-          <span aria-hidden="true">AD FILMS &amp; TVCS</span>
-          <span class="sep" aria-hidden="true">/</span>
-          <span aria-hidden="true">RURAL &amp; AGRI MARKETING</span>
-          <span class="sep" aria-hidden="true">/</span>
-          <span aria-hidden="true">FMCG BRAND ACTIVATION</span>
-          <span class="sep" aria-hidden="true">/</span>
-          <span aria-hidden="true">IEC &amp; BCC OUTREACH</span>
-          <span class="sep" aria-hidden="true">/</span>
-          <span aria-hidden="true">OUTDOOR &amp; TRANSIT BRANDING</span>
-          <span class="sep" aria-hidden="true">/</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- Impact Graphs, Geographical Presence Map & Client Logos -->
-    <section id="impact" class="section impact-section" aria-labelledby="impact-heading">
+    <!-- 2. Trusted Brands Swiper Carousel (Black #000) -->
+    <section class="section band-dark" style="padding-block: 3rem 4rem; border-block-start: 1px solid var(--rule-dark);" aria-labelledby="clients-heading">
       <div class="container">
-        <div class="section-header scroll-reveal">
+        <div class="section-header" style="margin-block-end: 2rem;">
           <div>
-            <p class="mono-kicker">DATA &amp; GEOGRAPHICAL PRESENCE</p>
-            <h2 id="impact-heading" class="section-title">Reach, capabilities &amp; India footprint.</h2>
+            <p class="mono-kicker">TRUSTED BY MEDIA, GOVT &amp; BRANDS</p>
+            <h2 id="clients-heading" class="section-title" style="font-size: clamp(1.6rem, 3vw, 2.5rem);">
+              We Have Helped Build Some Of The <span class="hl-yellow">Best Brands.</span>
+            </h2>
           </div>
-          <a href="team.html#geography" class="btn btn-secondary">Explore Geographical Presence &rarr;</a>
+          <div class="swiper-controls">
+            <button type="button" class="swiper-nav-btn clients-prev" aria-label="Previous client logos">&larr;</button>
+            <button type="button" class="swiper-nav-btn clients-next" aria-label="Next client logos">&rarr;</button>
+          </div>
+        </div>
+
+        <div class="swiper clients-swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide"><div class="client-logo-card"><img src="assets/logos/dd-kisan.png" alt="DD Kisan" loading="lazy"></div></div>
+            <div class="swiper-slide"><div class="client-logo-card"><img src="assets/logos/indian-railways.png" alt="Indian Railways" loading="lazy"></div></div>
+            <div class="swiper-slide"><div class="client-logo-card"><img src="assets/logos/jk-tyre.png" alt="JK Tyre" loading="lazy"></div></div>
+            <div class="swiper-slide"><div class="client-logo-card"><img src="assets/logos/ministry-of-tourism.png" alt="Ministry of Tourism" loading="lazy"></div></div>
+            <div class="swiper-slide"><div class="client-logo-card"><img src="assets/logos/up-govt.png" alt="Uttar Pradesh Government" loading="lazy"></div></div>
+            <div class="swiper-slide"><div class="client-logo-card"><img src="assets/logos/dainik-jagran.png" alt="Dainik Jagran" loading="lazy"></div></div>
+            <div class="swiper-slide"><div class="client-logo-card"><img src="assets/logos/amar-ujala.png" alt="Amar Ujala" loading="lazy"></div></div>
+            <div class="swiper-slide"><div class="client-logo-card"><img src="assets/logos/ndtv.png" alt="NDTV" loading="lazy"></div></div>
+            <div class="swiper-slide"><div class="client-logo-card"><img src="assets/logos/kerala-tourism.png" alt="Kerala Tourism" loading="lazy"></div></div>
+            <div class="swiper-slide"><div class="client-logo-card"><img src="assets/logos/meity.png" alt="MeitY" loading="lazy"></div></div>
+            <div class="swiper-slide"><div class="client-logo-card"><img src="assets/logos/myjio.png" alt="MyJio" loading="lazy"></div></div>
+            <div class="swiper-slide"><div class="client-logo-card"><img src="assets/logos/dd-sports.png" alt="DD Sports" loading="lazy"></div></div>
+            <div class="swiper-slide"><div class="client-logo-card"><img src="assets/logos/the-better-india.png" alt="The Better India" loading="lazy"></div></div>
+            <div class="swiper-slide"><div class="client-logo-card"><img src="assets/logos/bjp.png" alt="BJP" loading="lazy"></div></div>
+            <div class="swiper-slide"><div class="client-logo-card"><img src="assets/logos/aap.png" alt="Aam Aadmi Party" loading="lazy"></div></div>
+            <div class="swiper-slide"><div class="client-logo-card"><img src="assets/logos/samajwadi-party.png" alt="Samajwadi Party" loading="lazy"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Featured Work & Video Reels Swiper + Gallery Preview (Black #000) -->
+    <section id="work" class="section band-dark" style="border-block-start: 1px solid var(--rule-dark);" aria-labelledby="work-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="mono-kicker">FEATURED PRODUCTIONS &amp; CAMPAIGNS</p>
+            <h2 id="work-heading" class="section-title">Stories That Move <span class="hl-yellow">Millions.</span></h2>
+          </div>
+          <div style="display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap">
+            <div class="swiper-controls">
+              <button type="button" class="swiper-nav-btn reels-prev" aria-label="Previous reel">&larr;</button>
+              <button type="button" class="swiper-nav-btn reels-next" aria-label="Next reel">&rarr;</button>
+            </div>
+            <a href="videos.html" class="btn btn-secondary">All 16 Videos &rarr;</a>
+            <a href="gallery.html" class="btn btn-secondary">Photo Gallery &rarr;</a>
+          </div>
+        </div>
+
+        <div class="swiper reels-swiper" style="margin-block-end: 2.5rem;">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <article class="reel-slide-card">
+                <button type="button" class="reel-slide-thumb video-play-trigger" data-yt-id="16QzGqnSVrQ" data-yt-title="बाग़बान की रसोई | Episode 03 | Bagwan Ki Rasoi">
+                  <img src="https://i.ytimg.com/vi/16QzGqnSVrQ/hqdefault.jpg" alt="Bagwan Ki Rasoi Episode 03 DD Kisan" loading="lazy">
+                  <span class="play-badge" aria-hidden="true">&#9654;</span>
+                </button>
+                <div class="reel-slide-body">
+                  <span class="mono-label">DD KISAN DOCUMENTARY</span>
+                  <h3>बाग़बान की रसोई | Episode 03 | Bagwan Ki Rasoi</h3>
+                </div>
+              </article>
+            </div>
+            <div class="swiper-slide">
+              <article class="reel-slide-card">
+                <button type="button" class="reel-slide-thumb video-play-trigger" data-yt-id="OUmHBEeaQbo" data-yt-title="CSR Short Film NABARD Sravasti Uttar Pradesh">
+                  <img src="https://i.ytimg.com/vi/OUmHBEeaQbo/hqdefault.jpg" alt="CSR Short Film NABARD Sravasti" loading="lazy">
+                  <span class="play-badge" aria-hidden="true">&#9654;</span>
+                </button>
+                <div class="reel-slide-body">
+                  <span class="mono-label">CSR SHORT FILM</span>
+                  <h3>CSR Short Film "NABARD" Sravasti Uttar Pradesh</h3>
+                </div>
+              </article>
+            </div>
+            <div class="swiper-slide">
+              <article class="reel-slide-card">
+                <button type="button" class="reel-slide-thumb video-play-trigger" data-yt-id="fTCKXI-WcH0" data-yt-title="संस्कृति मंत्रालय &amp; India Today Group — Azadi Ka Amrit Mahotsav">
+                  <img src="https://i.ytimg.com/vi/fTCKXI-WcH0/hqdefault.jpg" alt="Ministry of Culture and India Today Group" loading="lazy">
+                  <span class="play-badge" aria-hidden="true">&#9654;</span>
+                </button>
+                <div class="reel-slide-body">
+                  <span class="mono-label">INDIA TODAY / AAJTAK</span>
+                  <h3>संस्कृति मंत्रालय &amp; India Today — Amrit Mahotsav</h3>
+                </div>
+              </article>
+            </div>
+            <div class="swiper-slide">
+              <article class="reel-slide-card">
+                <button type="button" class="reel-slide-thumb video-play-trigger" data-yt-id="BXJ1Mky1nKM" data-yt-title="Swaraj Power Tractor 50 Year Celebration">
+                  <img src="https://i.ytimg.com/vi/BXJ1Mky1nKM/hqdefault.jpg" alt="Swaraj Power Tractor 50 Year Celebration" loading="lazy">
+                  <span class="play-badge" aria-hidden="true">&#9654;</span>
+                </button>
+                <div class="reel-slide-body">
+                  <span class="mono-label">AGRI BRAND FILM</span>
+                  <h3>Swaraj Power Tractor 50 Year Celebration</h3>
+                </div>
+              </article>
+            </div>
+            <div class="swiper-slide">
+              <article class="reel-slide-card">
+                <button type="button" class="reel-slide-thumb video-play-trigger" data-yt-id="NTuUERBde_s" data-yt-title="The Eye City Netrodaya Eye Hospital TVC">
+                  <img src="https://i.ytimg.com/vi/NTuUERBde_s/hqdefault.jpg" alt="Netrodaya Eye Hospital TVC" loading="lazy">
+                  <span class="play-badge" aria-hidden="true">&#9654;</span>
+                </button>
+                <div class="reel-slide-body">
+                  <span class="mono-label">COMMERCIAL TVC</span>
+                  <h3>The Eye City Netrodaya Eye Hospital TVC</h3>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Real Event Photos (Click for Lightbox Modal) -->
+        <div class="photo-gallery-grid photo-gallery-grid--four">
+          <figure class="photo-tile" tabindex="0">
+            <img src="assets/media/event-03.jpg" alt="Lamp lighting ceremony at Kisan Karwaan 2.0" loading="lazy">
+            <figcaption><span>Kisan Karwaan 2.0</span><span class="mono-label">EVENT</span></figcaption>
+          </figure>
+          <figure class="photo-tile" tabindex="0">
+            <img src="assets/media/event-04.jpg" alt="Packed auditorium at Zonal Kisan Mahasabha" loading="lazy">
+            <figcaption><span>Zonal Kisan Mahasabha</span><span class="mono-label">AUDITORIUM</span></figcaption>
+          </figure>
+          <figure class="photo-tile" tabindex="0">
+            <img src="assets/media/event-06.jpg" alt="Women farmers delegation from 75 districts" loading="lazy">
+            <figcaption><span>75 Districts Delegation</span><span class="mono-label">OUTREACH</span></figcaption>
+          </figure>
+          <figure class="photo-tile" tabindex="0">
+            <img src="assets/media/event-09.jpg" alt="Cultural stage performance at Kisan Karwaan" loading="lazy">
+            <figcaption><span>Stage Production</span><span class="mono-label">STAGE</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Electric Yellow Impact Band (#FFE607): Metrics + Production Graph + Accurate India Map -->
+    <section id="impact" class="section band-yellow" aria-labelledby="impact-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="mono-kicker">OUR REACH &amp; IMPACT</p>
+            <h2 id="impact-heading" class="section-title">
+              We’re <span class="hl-black-box">Creators</span> Not Agents.
+            </h2>
+          </div>
+          <a href="team.html#geography" class="btn btn-secondary">Geographical Presence &rarr;</a>
+        </div>
+
+        <div class="metrics-row">
+          <div class="metric-box"><strong><span class="count-up" data-target="10">10</span>+</strong><span>Years Industry Craft</span></div>
+          <div class="metric-box"><strong><span class="count-up" data-target="10">10</span></strong><span>Integrated Verticals</span></div>
+          <div class="metric-box"><strong><span class="count-up" data-target="25">25</span>+</strong><span>Districts &amp; Pan-India</span></div>
+          <div class="metric-box"><strong><span class="count-up" data-target="360">360</span>°</strong><span>Concept to Execution</span></div>
         </div>
 
         <div class="graphs-grid">
-          <!-- Visual Chart 1: Campaign & Production Mix -->
-          <div class="graph-card scroll-reveal">
+          <div class="graph-card">
             <div class="graph-head">
               <h3>Campaign &amp; Production Mix</h3>
               <span class="mono-label">DELIVERY SHARE</span>
             </div>
-
-            <div class="bar-chart" aria-label="Campaign delivery breakdown">
+            <div class="bar-chart">
               <div class="bar-item">
-                <div class="bar-label-row">
-                  <span>Rural, Agri-Tech &amp; Mandi Campaigns</span>
-                  <span class="bar-pct">34%</span>
-                </div>
+                <div class="bar-label-row"><span>Rural, Agri-Tech &amp; Mandi Campaigns</span><span class="bar-pct">34%</span></div>
                 <div class="bar-track"><div class="bar-fill" style="--val: 34%"></div></div>
               </div>
               <div class="bar-item">
-                <div class="bar-label-row">
-                  <span>Ad Films, Documentaries &amp; TVCs</span>
-                  <span class="bar-pct">28%</span>
-                </div>
+                <div class="bar-label-row"><span>Ad Films, Documentaries &amp; TVCs</span><span class="bar-pct">28%</span></div>
                 <div class="bar-track"><div class="bar-fill" style="--val: 28%"></div></div>
               </div>
               <div class="bar-item">
-                <div class="bar-label-row">
-                  <span>Events, Exhibitions &amp; FMCG Activation</span>
-                  <span class="bar-pct">22%</span>
-                </div>
+                <div class="bar-label-row"><span>Events, Exhibitions &amp; FMCG Activation</span><span class="bar-pct">22%</span></div>
                 <div class="bar-track"><div class="bar-fill" style="--val: 22%"></div></div>
               </div>
               <div class="bar-item">
-                <div class="bar-label-row">
-                  <span>Digital, Influencer, IEC &amp; BCC Outreach</span>
-                  <span class="bar-pct">16%</span>
-                </div>
+                <div class="bar-label-row"><span>Digital, Influencer, IEC &amp; BCC Outreach</span><span class="bar-pct">16%</span></div>
                 <div class="bar-track"><div class="bar-fill" style="--val: 16%"></div></div>
               </div>
             </div>
-
             <div class="donut-row">
-              <svg class="donut-svg" width="88" height="88" viewBox="0 0 42 42" aria-hidden="true">
-                <circle cx="21" cy="21" r="15.915" fill="transparent" stroke="#eae5da" stroke-width="6"></circle>
-                <circle cx="21" cy="21" r="15.915" fill="transparent" stroke="#D9381E" stroke-width="6" stroke-dasharray="34 66" stroke-dashoffset="25"></circle>
-                <circle cx="21" cy="21" r="15.915" fill="transparent" stroke="#121110" stroke-width="6" stroke-dasharray="28 72" stroke-dashoffset="-9"></circle>
-                <circle cx="21" cy="21" r="15.915" fill="transparent" stroke="#6e6b64" stroke-width="6" stroke-dasharray="22 78" stroke-dashoffset="-37"></circle>
+              <svg width="84" height="84" viewBox="0 0 42 42" aria-hidden="true">
+                <circle cx="21" cy="21" r="15.915" fill="transparent" stroke="#ececec" stroke-width="6"></circle>
+                <circle cx="21" cy="21" r="15.915" fill="transparent" stroke="#FFE607" stroke-width="6" stroke-dasharray="34 66" stroke-dashoffset="25"></circle>
+                <circle cx="21" cy="21" r="15.915" fill="transparent" stroke="#000000" stroke-width="6" stroke-dasharray="28 72" stroke-dashoffset="-9"></circle>
+                <circle cx="21" cy="21" r="15.915" fill="transparent" stroke="#666666" stroke-width="6" stroke-dasharray="22 78" stroke-dashoffset="-37"></circle>
               </svg>
               <ul class="donut-legend">
-                <li><span class="legend-dot" style="background:#D9381E"></span>Grassroots &amp; Farmer Outreach</li>
-                <li><span class="legend-dot" style="background:#121110"></span>Broadcast &amp; OTT Film Units</li>
-                <li><span class="legend-dot" style="background:#6e6b64"></span>On-Ground Events &amp; Digital</li>
+                <li><span class="legend-dot" style="background:#FFE607;border:1px solid #000"></span>Grassroots &amp; Farmer Outreach</li>
+                <li><span class="legend-dot" style="background:#000000"></span>Broadcast &amp; OTT Film Units</li>
+                <li><span class="legend-dot" style="background:#666666"></span>On-Ground Events &amp; Digital</li>
               </ul>
             </div>
           </div>
 
-          <!-- Visual Chart 2: India Geographical Presence -->
-          <div class="graph-card scroll-reveal">
+          <div class="graph-card">
             <div class="graph-head">
               <h3>Our Geographical Presence</h3>
               <span class="mono-label">PAN-INDIA EXECUTION</span>
             </div>
-
             <div class="geo-layout">
               <div class="india-map-wrap">
                 <div class="india-map-mount"></div>
                 <p class="map-readout">Hover any state to inspect coverage</p>
               </div>
-
               <div>
-                <p class="body-md" style="margin-bottom:0.85rem">
+                <p style="margin:0 0 0.85rem;font-size:0.95rem;color:#444;">
                   Spanning rural mandis and urban metros — capturing grassroots stories across India.
                 </p>
                 <div class="state-chip-list">
@@ -275,60 +323,165 @@
             </div>
           </div>
         </div>
+      </div>
+    </section>
 
-        <!-- Real Clients Logo Carousel -->
-        <div class="clients-strip scroll-reveal" aria-label="Trusted by Media, Government and Brands">
-          <div class="clients-strip-head">
-            <span class="mono-kicker" style="margin:0">TRUSTED BY MEDIA, GOVT &amp; BRANDS</span>
-            <button type="button" id="logo-carousel-toggle" class="ticker-pause-btn" style="border:1px solid var(--ink)">
-              <span class="pause-label">Pause</span>
-              <span class="play-label" hidden>Play</span>
-            </button>
+    <!-- 5. Services Image-Card Grid (Black #000) -->
+    <section id="services" class="section band-dark" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="mono-kicker">OUR SERVICES (01 — 10)</p>
+            <h2 id="services-heading" class="section-title">Ten disciplines <span class="hl-yellow">under one roof.</span></h2>
           </div>
-          <div class="logo-carousel-viewport">
-            <div class="logo-carousel-track" id="logo-carousel-track">
-              <div class="client-logo-card"><img src="assets/logos/dd-kisan.png" alt="DD Kisan" loading="lazy"></div>
-              <div class="client-logo-card"><img src="assets/logos/indian-railways.png" alt="Indian Railways" loading="lazy"></div>
-              <div class="client-logo-card"><img src="assets/logos/jk-tyre.png" alt="JK Tyre" loading="lazy"></div>
-              <div class="client-logo-card"><img src="assets/logos/ministry-of-tourism.png" alt="Ministry of Tourism" loading="lazy"></div>
-              <div class="client-logo-card"><img src="assets/logos/up-govt.png" alt="Uttar Pradesh Government" loading="lazy"></div>
-              <div class="client-logo-card"><img src="assets/logos/dainik-jagran.png" alt="Dainik Jagran" loading="lazy"></div>
-              <div class="client-logo-card"><img src="assets/logos/amar-ujala.png" alt="Amar Ujala" loading="lazy"></div>
-              <div class="client-logo-card"><img src="assets/logos/ndtv.png" alt="NDTV" loading="lazy"></div>
-              <div class="client-logo-card"><img src="assets/logos/kerala-tourism.png" alt="Kerala Tourism" loading="lazy"></div>
-              <div class="client-logo-card"><img src="assets/logos/meity.png" alt="Ministry of Electronics &amp; IT" loading="lazy"></div>
-              <div class="client-logo-card"><img src="assets/logos/myjio.png" alt="MyJio" loading="lazy"></div>
-              <div class="client-logo-card"><img src="assets/logos/dd-sports.png" alt="DD Sports" loading="lazy"></div>
-              <div class="client-logo-card"><img src="assets/logos/the-better-india.png" alt="The Better India" loading="lazy"></div>
-              <div class="client-logo-card"><img src="assets/logos/bjp.png" alt="BJP" loading="lazy"></div>
-              <div class="client-logo-card"><img src="assets/logos/aap.png" alt="Aam Aadmi Party" loading="lazy"></div>
-              <div class="client-logo-card"><img src="assets/logos/samajwadi-party.png" alt="Samajwadi Party" loading="lazy"></div>
-              <!-- Seamless loop duplicate -->
-              <div class="client-logo-card" aria-hidden="true"><img src="assets/logos/dd-kisan.png" alt="" loading="lazy"></div>
-              <div class="client-logo-card" aria-hidden="true"><img src="assets/logos/indian-railways.png" alt="" loading="lazy"></div>
-              <div class="client-logo-card" aria-hidden="true"><img src="assets/logos/jk-tyre.png" alt="" loading="lazy"></div>
-              <div class="client-logo-card" aria-hidden="true"><img src="assets/logos/ministry-of-tourism.png" alt="" loading="lazy"></div>
-              <div class="client-logo-card" aria-hidden="true"><img src="assets/logos/up-govt.png" alt="" loading="lazy"></div>
-              <div class="client-logo-card" aria-hidden="true"><img src="assets/logos/dainik-jagran.png" alt="" loading="lazy"></div>
-              <div class="client-logo-card" aria-hidden="true"><img src="assets/logos/amar-ujala.png" alt="" loading="lazy"></div>
-              <div class="client-logo-card" aria-hidden="true"><img src="assets/logos/ndtv.png" alt="" loading="lazy"></div>
-              <div class="client-logo-card" aria-hidden="true"><img src="assets/logos/kerala-tourism.png" alt="" loading="lazy"></div>
-              <div class="client-logo-card" aria-hidden="true"><img src="assets/logos/meity.png" alt="" loading="lazy"></div>
-              <div class="client-logo-card" aria-hidden="true"><img src="assets/logos/myjio.png" alt="" loading="lazy"></div>
-              <div class="client-logo-card" aria-hidden="true"><img src="assets/logos/dd-sports.png" alt="" loading="lazy"></div>
-              <div class="client-logo-card" aria-hidden="true"><img src="assets/logos/the-better-india.png" alt="" loading="lazy"></div>
-              <div class="client-logo-card" aria-hidden="true"><img src="assets/logos/bjp.png" alt="" loading="lazy"></div>
-              <div class="client-logo-card" aria-hidden="true"><img src="assets/logos/aap.png" alt="" loading="lazy"></div>
-              <div class="client-logo-card" aria-hidden="true"><img src="assets/logos/samajwadi-party.png" alt="" loading="lazy"></div>
-            </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter services by category">
+            <button type="button" class="filter-chip is-active" data-filter="all">All (10)</button>
+            <button type="button" class="filter-chip" data-filter="field">Rural &amp; Field</button>
+            <button type="button" class="filter-chip" data-filter="media">Media &amp; Digital</button>
+            <button type="button" class="filter-chip" data-filter="studio">Production &amp; Brand</button>
           </div>
         </div>
 
-        <!-- Studio Infrastructure (3 Visual Cards with Brochure Photos) -->
+        <div class="services-card-grid" id="services-grid">
+          <article class="service-card" data-category="field">
+            <div class="service-card-media">
+              <img src="assets/media/event-06.jpg" alt="Rural and Agri Marketing" loading="lazy">
+              <span class="service-card-badge">01 // RURAL &amp; FIELD</span>
+            </div>
+            <div class="service-card-body">
+              <h3>Rural &amp; Agri Marketing</h3>
+              <p>Agri-tech marketing, farmer engagement, mandi campaigns, and village-level field activities.</p>
+              <a href="#contact" class="btn btn-primary btn-full service-brief-btn" data-service="Rural &amp; Agri Marketing">Brief This Service &nearr;</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="field">
+            <div class="service-card-media">
+              <img src="assets/images/brand-activation.jpg" alt="FMCG and Urban-Rural Brand Activation" loading="lazy">
+              <span class="service-card-badge">02 // ACTIVATION</span>
+            </div>
+            <div class="service-card-body">
+              <h3>FMCG &amp; Urban-Rural Brand Activation</h3>
+              <p>Product sampling, mall activations, retail campaigns, and live consumer engagement.</p>
+              <a href="#contact" class="btn btn-primary btn-full service-brief-btn" data-service="FMCG &amp; Urban-Rural Brand Activation">Brief This Service &nearr;</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="media">
+            <div class="service-card-media">
+              <img src="assets/images/digital-influencer.jpg" alt="360 Degree Marketing and Sales Solutions" loading="lazy">
+              <span class="service-card-badge">03 // STRATEGY</span>
+            </div>
+            <div class="service-card-body">
+              <h3>360 Degree Marketing &amp; Sales Solutions</h3>
+              <p>Unified marketing, sales planning, market development, and customer engagement.</p>
+              <a href="#contact" class="btn btn-primary btn-full service-brief-btn" data-service="360 Degree Marketing &amp; Sales Solutions">Brief This Service &nearr;</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="media">
+            <div class="service-card-media">
+              <img src="assets/images/outdoor-transit.jpg" alt="Media Planning and Advertising" loading="lazy">
+              <span class="service-card-badge">04 // MEDIA BUYING</span>
+            </div>
+            <div class="service-card-body">
+              <h3>Media Planning &amp; Advertising</h3>
+              <p>Strategic media buying across TV, satellite/cable, radio, newspapers, and print.</p>
+              <a href="#contact" class="btn btn-primary btn-full service-brief-btn" data-service="Media Planning &amp; Advertising">Brief This Service &nearr;</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="media">
+            <div class="service-card-media">
+              <img src="assets/media/unit-design.jpg" alt="Digital Marketing and Influencer Campaigns" loading="lazy">
+              <span class="service-card-badge">05 // DIGITAL</span>
+            </div>
+            <div class="service-card-body">
+              <h3>Digital Marketing &amp; Influencer Campaigns</h3>
+              <p>Social media marketing, SEO, influencer collaborations, celebrity &amp; OTT campaigns.</p>
+              <a href="#contact" class="btn btn-primary btn-full service-brief-btn" data-service="Digital Marketing &amp; Influencer Campaigns">Brief This Service &nearr;</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="studio">
+            <div class="service-card-media">
+              <img src="assets/media/anup-pandey.jpg" alt="Film, Video and Audio Production" loading="lazy">
+              <span class="service-card-badge">06 // PRODUCTION</span>
+            </div>
+            <div class="service-card-body">
+              <h3>Film, Video &amp; Audio Production</h3>
+              <p>Ad films, corporate videos, documentaries, and promotional content from script to master.</p>
+              <a href="#contact" class="btn btn-primary btn-full service-brief-btn" data-service="Film, Video &amp; Audio Production">Brief This Service &nearr;</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="studio">
+            <div class="service-card-media">
+              <img src="assets/media/event-01.jpg" alt="Branding, Design and Printing Solutions" loading="lazy">
+              <span class="service-card-badge">07 // BRAND &amp; PRINT</span>
+            </div>
+            <div class="service-card-body">
+              <h3>Branding, Design &amp; Printing Solutions</h3>
+              <p>Brand identity, multilingual translation, brochures, catalogues, posters, and printing.</p>
+              <a href="#contact" class="btn btn-primary btn-full service-brief-btn" data-service="Branding, Design &amp; Printing Solutions">Brief This Service &nearr;</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="field">
+            <div class="service-card-media">
+              <img src="assets/images/rural-agri.jpg" alt="Outdoor, Transit and Retail Branding" loading="lazy">
+              <span class="service-card-badge">08 // OUTDOOR</span>
+            </div>
+            <div class="service-card-body">
+              <h3>Outdoor, Transit &amp; Retail Branding</h3>
+              <p>Hoardings, wall paintings, auto-rickshaw &amp; vehicle wraps, shop boards, and displays.</p>
+              <a href="#contact" class="btn btn-primary btn-full service-brief-btn" data-service="Outdoor, Transit &amp; Retail Branding">Brief This Service &nearr;</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="field">
+            <div class="service-card-media">
+              <img src="assets/media/event-04.jpg" alt="Events, Exhibitions and Field Promotions" loading="lazy">
+              <span class="service-card-badge">09 // EVENTS</span>
+            </div>
+            <div class="service-card-body">
+              <h3>Events, Exhibitions &amp; Field Promotions</h3>
+              <p>Fairs, jatras, exhibitions, stall fabrication, product launches, and farmer meets.</p>
+              <a href="#contact" class="btn btn-primary btn-full service-brief-btn" data-service="Events, Exhibitions &amp; Field Promotions">Brief This Service &nearr;</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="media">
+            <div class="service-card-media">
+              <img src="assets/media/event-08.jpg" alt="Communication, Research and Outreach Solutions" loading="lazy">
+              <span class="service-card-badge">10 // OUTREACH</span>
+            </div>
+            <div class="service-card-body">
+              <h3>Communication, Research &amp; Outreach Solutions</h3>
+              <p>IEC &amp; BCC campaigns, consumer surveys, field studies, and customer onboarding.</p>
+              <a href="#contact" class="btn btn-primary btn-full service-brief-btn" data-service="Communication, Research &amp; Outreach Solutions">Brief This Service &nearr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. White Contrast Band (#FFF): Studio Infrastructure Units 01-03 -->
+    <section class="section band-white" aria-labelledby="infra-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="mono-kicker">STUDIO INFRASTRUCTURE</p>
+            <h2 id="infra-heading" class="section-title">World-class gear <span class="hl-black-box">in-house.</span></h2>
+          </div>
+          <p class="section-sub">Arri, RED, Sony FS7, Drones, DaVinci Resolve, and full audio mastering suites.</p>
+        </div>
+
         <div class="infra-grid">
-          <article class="infra-card scroll-reveal">
+          <article class="infra-card">
             <div class="infra-media">
-              <img src="assets/media/unit-design.jpg" alt="Design and post-production color grading suite" loading="lazy" width="1155" height="1055">
+              <img src="assets/media/unit-design.jpg" alt="Design and post-production color grading suite" loading="lazy">
               <span class="infra-badge">UNIT 01 // DESIGN &amp; POST</span>
             </div>
             <div class="infra-body">
@@ -343,9 +496,9 @@
             </div>
           </article>
 
-          <article class="infra-card scroll-reveal">
+          <article class="infra-card">
             <div class="infra-media">
-              <img src="assets/media/unit-camera.jpg" alt="Cinema camera rig, lenses, and drone production unit" loading="lazy" width="1154" height="1055">
+              <img src="assets/media/unit-camera.jpg" alt="Cinema camera rig, lenses, and drone production unit" loading="lazy">
               <span class="infra-badge">UNIT 02 // CAMERA &amp; DRONE</span>
             </div>
             <div class="infra-body">
@@ -360,9 +513,9 @@
             </div>
           </article>
 
-          <article class="infra-card scroll-reveal">
+          <article class="infra-card">
             <div class="infra-media">
-              <img src="assets/media/unit-audio.jpg" alt="Sound-treated audio recording and mastering studio" loading="lazy" width="1154" height="1055">
+              <img src="assets/media/unit-audio.jpg" alt="Sound-treated audio recording and mastering studio" loading="lazy">
               <span class="infra-badge">UNIT 03 // AUDIO STUDIO</span>
             </div>
             <div class="infra-body">
@@ -380,163 +533,20 @@
       </div>
     </section>
 
-    <!-- Interactive 10 Services Split Showcase -->
-    <section id="services" class="section services-section" aria-labelledby="services-heading">
+    <!-- 7. Leadership & Team + Testimonials Swiper (Black #000) -->
+    <section id="team" class="section band-dark" aria-labelledby="team-heading">
       <div class="container">
-        <div class="section-header scroll-reveal">
-          <div>
-            <p class="mono-kicker">OUR SERVICES (01 — 10)</p>
-            <h2 id="services-heading" class="section-title">Ten disciplines under one roof.</h2>
-          </div>
-
-          <div class="filter-bar" role="group" aria-label="Filter services by category">
-            <button type="button" class="filter-chip is-active" data-filter="all">All (10)</button>
-            <button type="button" class="filter-chip" data-filter="field">Rural &amp; Field</button>
-            <button type="button" class="filter-chip" data-filter="media">Media &amp; Digital</button>
-            <button type="button" class="filter-chip" data-filter="studio">Production &amp; Brand</button>
-          </div>
-        </div>
-
-        <div class="services-card-grid" id="services-grid">
-          <article class="service-card scroll-reveal" data-category="field">
-            <div class="service-card-media">
-              <img src="assets/media/event-06.jpg" alt="Rural and Agri Marketing" loading="lazy" width="1280" height="800">
-              <span class="service-card-badge">01 // RURAL &amp; FIELD</span>
-            </div>
-            <div class="service-card-body">
-              <h3>Rural &amp; Agri Marketing</h3>
-              <p>Agri-tech marketing, farmer engagement, mandi campaigns, and village-level field activities.</p>
-              <a href="#contact" class="btn btn-primary btn-full service-brief-btn" data-service="Rural &amp; Agri Marketing">Brief This Service &nearr;</a>
-            </div>
-          </article>
-
-          <article class="service-card scroll-reveal" data-category="field">
-            <div class="service-card-media">
-              <img src="assets/images/brand-activation.jpg" alt="FMCG and Urban-Rural Brand Activation" loading="lazy" width="1280" height="720">
-              <span class="service-card-badge">02 // ACTIVATION</span>
-            </div>
-            <div class="service-card-body">
-              <h3>FMCG &amp; Urban-Rural Brand Activation</h3>
-              <p>Product sampling, mall activations, retail campaigns, and live consumer engagement.</p>
-              <a href="#contact" class="btn btn-primary btn-full service-brief-btn" data-service="FMCG &amp; Urban-Rural Brand Activation">Brief This Service &nearr;</a>
-            </div>
-          </article>
-
-          <article class="service-card scroll-reveal" data-category="media">
-            <div class="service-card-media">
-              <img src="assets/images/digital-influencer.jpg" alt="360 Degree Marketing and Sales Solutions" loading="lazy" width="1280" height="720">
-              <span class="service-card-badge">03 // STRATEGY</span>
-            </div>
-            <div class="service-card-body">
-              <h3>360 Degree Marketing &amp; Sales Solutions</h3>
-              <p>Unified marketing, sales planning, market development, and customer engagement.</p>
-              <a href="#contact" class="btn btn-primary btn-full service-brief-btn" data-service="360 Degree Marketing &amp; Sales Solutions">Brief This Service &nearr;</a>
-            </div>
-          </article>
-
-          <article class="service-card scroll-reveal" data-category="media">
-            <div class="service-card-media">
-              <img src="assets/images/outdoor-transit.jpg" alt="Media Planning and Advertising" loading="lazy" width="1280" height="720">
-              <span class="service-card-badge">04 // MEDIA BUYING</span>
-            </div>
-            <div class="service-card-body">
-              <h3>Media Planning &amp; Advertising</h3>
-              <p>Strategic media buying across TV, satellite/cable, radio, newspapers, and print.</p>
-              <a href="#contact" class="btn btn-primary btn-full service-brief-btn" data-service="Media Planning &amp; Advertising">Brief This Service &nearr;</a>
-            </div>
-          </article>
-
-          <article class="service-card scroll-reveal" data-category="media">
-            <div class="service-card-media">
-              <img src="assets/media/unit-design.jpg" alt="Digital Marketing and Influencer Campaigns" loading="lazy" width="1155" height="1055">
-              <span class="service-card-badge">05 // DIGITAL</span>
-            </div>
-            <div class="service-card-body">
-              <h3>Digital Marketing &amp; Influencer Campaigns</h3>
-              <p>Social media marketing, SEO, influencer collaborations, celebrity &amp; OTT campaigns.</p>
-              <a href="#contact" class="btn btn-primary btn-full service-brief-btn" data-service="Digital Marketing &amp; Influencer Campaigns">Brief This Service &nearr;</a>
-            </div>
-          </article>
-
-          <article class="service-card scroll-reveal" data-category="studio">
-            <div class="service-card-media">
-              <img src="assets/media/anup-pandey.jpg" alt="Film, Video and Audio Production" loading="lazy" width="800" height="800">
-              <span class="service-card-badge">06 // PRODUCTION</span>
-            </div>
-            <div class="service-card-body">
-              <h3>Film, Video &amp; Audio Production</h3>
-              <p>Ad films, corporate videos, documentaries, and promotional content from script to master.</p>
-              <a href="#contact" class="btn btn-primary btn-full service-brief-btn" data-service="Film, Video &amp; Audio Production">Brief This Service &nearr;</a>
-            </div>
-          </article>
-
-          <article class="service-card scroll-reveal" data-category="studio">
-            <div class="service-card-media">
-              <img src="assets/media/event-01.jpg" alt="Branding, Design and Printing Solutions" loading="lazy" width="1280" height="800">
-              <span class="service-card-badge">07 // BRAND &amp; PRINT</span>
-            </div>
-            <div class="service-card-body">
-              <h3>Branding, Design &amp; Printing Solutions</h3>
-              <p>Brand identity, multilingual translation, brochures, catalogues, posters, and printing.</p>
-              <a href="#contact" class="btn btn-primary btn-full service-brief-btn" data-service="Branding, Design &amp; Printing Solutions">Brief This Service &nearr;</a>
-            </div>
-          </article>
-
-          <article class="service-card scroll-reveal" data-category="field">
-            <div class="service-card-media">
-              <img src="assets/images/rural-agri.jpg" alt="Outdoor, Transit and Retail Branding" loading="lazy" width="1280" height="720">
-              <span class="service-card-badge">08 // OUTDOOR</span>
-            </div>
-            <div class="service-card-body">
-              <h3>Outdoor, Transit &amp; Retail Branding</h3>
-              <p>Hoardings, wall paintings, auto-rickshaw &amp; vehicle wraps, shop boards, and displays.</p>
-              <a href="#contact" class="btn btn-primary btn-full service-brief-btn" data-service="Outdoor, Transit &amp; Retail Branding">Brief This Service &nearr;</a>
-            </div>
-          </article>
-
-          <article class="service-card scroll-reveal" data-category="field">
-            <div class="service-card-media">
-              <img src="assets/media/event-04.jpg" alt="Events, Exhibitions and Field Promotions" loading="lazy" width="1280" height="800">
-              <span class="service-card-badge">09 // EVENTS</span>
-            </div>
-            <div class="service-card-body">
-              <h3>Events, Exhibitions &amp; Field Promotions</h3>
-              <p>Fairs, jatras, exhibitions, stall fabrication, product launches, and farmer meets.</p>
-              <a href="#contact" class="btn btn-primary btn-full service-brief-btn" data-service="Events, Exhibitions &amp; Field Promotions">Brief This Service &nearr;</a>
-            </div>
-          </article>
-
-          <article class="service-card scroll-reveal" data-category="media">
-            <div class="service-card-media">
-              <img src="assets/media/event-08.jpg" alt="Communication, Research and Outreach Solutions" loading="lazy" width="1280" height="800">
-              <span class="service-card-badge">10 // OUTREACH</span>
-            </div>
-            <div class="service-card-body">
-              <h3>Communication, Research &amp; Outreach Solutions</h3>
-              <p>IEC &amp; BCC campaigns, consumer surveys, field studies, and customer onboarding.</p>
-              <a href="#contact" class="btn btn-primary btn-full service-brief-btn" data-service="Communication, Research &amp; Outreach Solutions">Brief This Service &nearr;</a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Leadership & Core Team Preview -->
-    <section id="team" class="section" aria-labelledby="team-heading">
-      <div class="container">
-        <div class="section-header scroll-reveal">
+        <div class="section-header">
           <div>
             <p class="mono-kicker">LEADERSHIP &amp; CREATIVE TEAM</p>
-            <h2 id="team-heading" class="section-title">The storytellers behind the lens.</h2>
+            <h2 id="team-heading" class="section-title">The storytellers <span class="hl-yellow">behind the lens.</span></h2>
           </div>
           <a href="team.html" class="btn btn-secondary">Full Team &amp; Expertise &rarr;</a>
         </div>
 
-        <div class="team-grid">
-          <article class="team-card scroll-reveal">
-            <div class="team-photo">
-              <div class="team-monogram" aria-hidden="true">MS</div>
-            </div>
+        <div class="team-grid" style="margin-block-end: 4rem;">
+          <article class="team-card">
+            <div class="team-photo"><div class="team-monogram" aria-hidden="true">MS</div></div>
             <div class="team-info">
               <span class="team-role">Founder &amp; Creative Director</span>
               <h3>Mohit Saini</h3>
@@ -545,10 +555,8 @@
             </div>
           </article>
 
-          <article class="team-card scroll-reveal">
-            <div class="team-photo">
-              <img src="assets/media/anup-pandey.jpg" alt="Anup Kumar Pandey, Director of Photography and Cinematographer on set with cinema cameras" loading="lazy" width="800" height="800">
-            </div>
+          <article class="team-card">
+            <div class="team-photo"><img src="assets/media/anup-pandey.jpg" alt="Anup Kumar Pandey, Director of Photography" loading="lazy"></div>
             <div class="team-info">
               <span class="team-role">Director of Photography (DOP)</span>
               <h3>Anup Kumar Pandey</h3>
@@ -557,10 +565,8 @@
             </div>
           </article>
 
-          <article class="team-card scroll-reveal">
-            <div class="team-photo">
-              <img src="assets/media/kapil-chauhan.jpg" alt="Portrait of Kapil Chauhan, Writer and Director at Lucky Creative Arts" loading="lazy" width="800" height="800">
-            </div>
+          <article class="team-card">
+            <div class="team-photo"><img src="assets/media/kapil-chauhan.jpg" alt="Kapil Chauhan, Writer and Director" loading="lazy"></div>
             <div class="team-info">
               <span class="team-role">Writer &amp; Director</span>
               <h3>Kapil Chauhan</h3>
@@ -569,176 +575,78 @@
             </div>
           </article>
         </div>
-      </div>
-    </section>
 
-    <!-- Real Event Image & YouTube Video Gallery Preview -->
-    <section id="work" class="section blog-section" aria-labelledby="work-heading">
-      <div class="container">
-        <div class="section-header scroll-reveal">
-          <div>
-            <p class="mono-kicker">REAL CAMPAIGN MEDIA</p>
-            <h2 id="work-heading" class="section-title">Image &amp; YouTube Video Galleries.</h2>
-          </div>
-          <div style="display:flex;gap:0.6rem;flex-wrap:wrap">
-            <a href="gallery.html" class="btn btn-primary">All Photos (10+) &rarr;</a>
-            <a href="videos.html" class="btn btn-secondary">All YouTube Videos (16) &rarr;</a>
-          </div>
-        </div>
-
-        <div class="photo-gallery-grid photo-gallery-grid--four" style="margin-block-end:2rem">
-          <figure class="photo-tile scroll-reveal" tabindex="0">
-            <img src="assets/media/event-03.jpg" alt="Lamp lighting ceremony at Kisan Karwaan 2.0" loading="lazy" width="1280" height="800">
-            <figcaption><span>Kisan Karwaan 2.0 Inauguration</span><span class="mono-label">EVENT</span></figcaption>
-          </figure>
-          <figure class="photo-tile scroll-reveal" tabindex="0">
-            <img src="assets/media/event-04.jpg" alt="Packed auditorium of farmers at Zonal Kisan Mahasabha" loading="lazy" width="1280" height="800">
-            <figcaption><span>Zonal Kisan Mahasabha</span><span class="mono-label">AUDITORIUM</span></figcaption>
-          </figure>
-          <figure class="photo-tile scroll-reveal" tabindex="0">
-            <img src="assets/media/event-06.jpg" alt="Women farmers delegation at Kisan Karwaan 2.0" loading="lazy" width="1280" height="800">
-            <figcaption><span>75 Districts Farmer Delegation</span><span class="mono-label">OUTREACH</span></figcaption>
-          </figure>
-          <figure class="photo-tile scroll-reveal" tabindex="0">
-            <img src="assets/media/event-09.jpg" alt="Cultural performance on stage at Kisan Karwaan 2.0" loading="lazy" width="1280" height="800">
-            <figcaption><span>Cultural Stage Production</span><span class="mono-label">STAGE</span></figcaption>
-          </figure>
-        </div>
-
-        <div class="video-grid">
-          <article class="video-card scroll-reveal">
-            <button type="button" class="video-thumb-btn video-play-trigger" data-yt-id="16QzGqnSVrQ" data-yt-title="बाग़बान की रसोई | Episode 03 | Bagwan Ki Rasoi">
-              <img src="https://i.ytimg.com/vi/16QzGqnSVrQ/hqdefault.jpg" alt="Bagwan Ki Rasoi Episode 03 DD Kisan" loading="lazy" width="480" height="360">
-              <span class="play-badge" aria-hidden="true">&#9654;</span>
-            </button>
-            <div class="video-body">
-              <span class="mono-label">DD KISAN</span>
-              <h3>बाग़बान की रसोई | Episode 03 | Bagwan Ki Rasoi</h3>
-              <a class="video-yt-link" href="https://youtu.be/16QzGqnSVrQ?si=nQfkD1fol9bAD_bv" target="_blank" rel="noopener noreferrer">Watch on YouTube &nearr;</a>
-            </div>
-          </article>
-
-          <article class="video-card scroll-reveal">
-            <button type="button" class="video-thumb-btn video-play-trigger" data-yt-id="OUmHBEeaQbo" data-yt-title="CSR Short Film NABARD Sravasti Uttar Pradesh">
-              <img src="https://i.ytimg.com/vi/OUmHBEeaQbo/hqdefault.jpg" alt="CSR Short Film NABARD Sravasti Uttar Pradesh" loading="lazy" width="480" height="360">
-              <span class="play-badge" aria-hidden="true">&#9654;</span>
-            </button>
-            <div class="video-body">
-              <span class="mono-label">CSR SHORT FILM</span>
-              <h3>CSR Short Film "NABARD" Sravasti Uttar Pradesh</h3>
-              <a class="video-yt-link" href="https://www.youtube.com/watch?v=OUmHBEeaQbo" target="_blank" rel="noopener noreferrer">Watch on YouTube &nearr;</a>
-            </div>
-          </article>
-
-          <article class="video-card scroll-reveal">
-            <button type="button" class="video-thumb-btn video-play-trigger" data-yt-id="fTCKXI-WcH0" data-yt-title="संस्कृति मंत्रालय &amp; India Today Group — Azadi Ka Amrit Mahotsav">
-              <img src="https://i.ytimg.com/vi/fTCKXI-WcH0/hqdefault.jpg" alt="Ministry of Culture and India Today Group AajTak" loading="lazy" width="480" height="360">
-              <span class="play-badge" aria-hidden="true">&#9654;</span>
-            </button>
-            <div class="video-body">
-              <span class="mono-label">INDIA TODAY / AAJTAK</span>
-              <h3>संस्कृति मंत्रालय &amp; India Today Group — Azadi Ka Amrit Mahotsav</h3>
-              <a class="video-yt-link" href="https://www.youtube.com/watch?v=fTCKXI-WcH0" target="_blank" rel="noopener noreferrer">Watch on YouTube &nearr;</a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Testimonials from Brochure -->
-    <section class="section" aria-labelledby="testimonials-heading">
-      <div class="container">
-        <div class="section-header scroll-reveal">
+        <div class="section-header" style="margin-block-end: 1.75rem;">
           <div>
             <p class="mono-kicker">CLIENT TESTIMONIALS</p>
-            <h2 id="testimonials-heading" class="section-title">What partners say.</h2>
+            <h2 class="section-title" style="font-size: clamp(1.75rem, 3.2vw, 2.5rem);">What partners say.</h2>
+          </div>
+          <div class="swiper-controls">
+            <button type="button" class="swiper-nav-btn testi-prev" aria-label="Previous testimonial">&larr;</button>
+            <button type="button" class="swiper-nav-btn testi-next" aria-label="Next testimonial">&rarr;</button>
           </div>
         </div>
 
-        <div class="testimonials-grid">
-          <article class="testimonial-card scroll-reveal">
-            <blockquote>“Lucky Creative Arts is a very tactical production house and can turn around difficult shoots in a short period of time. Very impressed with their post-production timelines &amp; output.”</blockquote>
-            <div class="testimonial-author">
-              <strong>Navtesh Kumar</strong>
-              <span>Founder &amp; CEO, Navtesh Kumar Films</span>
+        <div class="swiper testimonials-swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <article class="testimonial-card">
+                <blockquote>“Lucky Creative Arts is a very tactical production house and can turn around difficult shoots in a short period of time. Very impressed with their post-production timelines &amp; output.”</blockquote>
+                <div class="testimonial-author"><strong>Navtesh Kumar</strong><span>Founder &amp; CEO, Navtesh Kumar Films</span></div>
+              </article>
             </div>
-          </article>
-
-          <article class="testimonial-card scroll-reveal">
-            <blockquote>“I've worked with numerous production companies in my time, but I can honestly say that for me, Lucky Creative Arts rate as one of the very top company.”</blockquote>
-            <div class="testimonial-author">
-              <strong>Shreya Sinha</strong>
-              <span>Actor &amp; Model</span>
+            <div class="swiper-slide">
+              <article class="testimonial-card">
+                <blockquote>“I've worked with numerous production companies in my time, but I can honestly say that for me, Lucky Creative Arts rate as one of the very top company.”</blockquote>
+                <div class="testimonial-author"><strong>Shreya Sinha</strong><span>Actor &amp; Model</span></div>
+              </article>
             </div>
-          </article>
-
-          <article class="testimonial-card scroll-reveal">
-            <blockquote>“Working with LCA is very collaborative and flexible experience. Their relaxed style allowed us to manage ongoing needs of the business whilst filming &amp; shooting took place.”</blockquote>
-            <div class="testimonial-author">
-              <strong>Sameer Bagai</strong>
-              <span>Founder, Bagai Steel Ghaziabad</span>
+            <div class="swiper-slide">
+              <article class="testimonial-card">
+                <blockquote>“Working with LCA is very collaborative and flexible experience. Their relaxed style allowed us to manage ongoing needs of the business whilst filming &amp; shooting took place.”</blockquote>
+                <div class="testimonial-author"><strong>Sameer Bagai</strong><span>Founder, Bagai Steel Ghaziabad</span></div>
+              </article>
             </div>
-          </article>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Journal / Blog Section on Home -->
-    <section id="blog" class="section blog-section" aria-labelledby="blog-heading">
+    <!-- 8. White Contrast Band (#FFF): Journal / Blog Preview -->
+    <section id="blog" class="section band-white" aria-labelledby="blog-heading">
       <div class="container">
-        <div class="section-header scroll-reveal">
+        <div class="section-header">
           <div>
             <p class="mono-kicker">JOURNAL &amp; CAMPAIGN INSIGHTS</p>
-            <h2 id="blog-heading" class="section-title">Field notes from the studio.</h2>
+            <h2 id="blog-heading" class="section-title">Field notes <span class="hl-black-box">from the studio.</span></h2>
           </div>
           <a href="blog/index.html" class="btn btn-secondary">View All Articles &rarr;</a>
         </div>
 
         <div class="blog-grid">
-          <article class="blog-card scroll-reveal">
-            <div class="blog-thumb">
-              <img src="assets/images/rural-agri.jpg" alt="Branded LED promotional van in rural agricultural fields" loading="lazy" width="1280" height="720">
-            </div>
+          <article class="blog-card">
+            <div class="blog-thumb"><img src="assets/images/rural-agri.jpg" alt="Branded LED promotional van in rural fields" loading="lazy"></div>
             <div class="blog-body">
-              <div class="blog-meta">
-                <span class="blog-cat">Rural &amp; Field</span>
-                <span>5 Min Read</span>
-              </div>
-              <h3 class="blog-title">
-                <a href="blog/rural-agri-marketing-india.html">Beyond the Metro: How Mandi Campaigns &amp; Mobile Vans Win Rural India</a>
-              </h3>
+              <div class="blog-meta"><span>Rural &amp; Field</span><span>5 Min Read</span></div>
+              <h3 class="blog-title"><a href="blog/rural-agri-marketing-india.html">Beyond the Metro: How Mandi Campaigns &amp; Mobile Vans Win Rural India</a></h3>
               <span class="blog-read-more">Read Article &rarr;</span>
             </div>
           </article>
 
-          <article class="blog-card scroll-reveal">
-            <div class="blog-thumb">
-              <img src="assets/images/hero-studio.jpg" alt="Commercial ad film shoot inside a soundstage studio" loading="lazy" width="1280" height="720">
-            </div>
+          <article class="blog-card">
+            <div class="blog-thumb"><img src="assets/images/hero-studio.jpg" alt="Commercial ad film shoot inside a soundstage" loading="lazy"></div>
             <div class="blog-body">
-              <div class="blog-meta">
-                <span class="blog-cat">Film &amp; Production</span>
-                <span>4 Min Read</span>
-              </div>
-              <h3 class="blog-title">
-                <a href="blog/ad-film-production-storytelling.html">From Script to Soundstage: Crafting Ad Films That Stay Remembered</a>
-              </h3>
+              <div class="blog-meta"><span>Film &amp; Production</span><span>4 Min Read</span></div>
+              <h3 class="blog-title"><a href="blog/ad-film-production-storytelling.html">From Script to Soundstage: Crafting Ad Films That Stay Remembered</a></h3>
               <span class="blog-read-more">Read Article &rarr;</span>
             </div>
           </article>
 
-          <article class="blog-card scroll-reveal">
-            <div class="blog-thumb">
-              <img src="assets/images/brand-activation.jpg" alt="Urban FMCG brand activation booth inside a shopping mall" loading="lazy" width="1280" height="720">
-            </div>
+          <article class="blog-card">
+            <div class="blog-thumb"><img src="assets/images/brand-activation.jpg" alt="Urban FMCG brand activation booth" loading="lazy"></div>
             <div class="blog-body">
-              <div class="blog-meta">
-                <span class="blog-cat">Brand Activation</span>
-                <span>6 Min Read</span>
-              </div>
-              <h3 class="blog-title">
-                <a href="blog/fmcg-brand-activation-playbook.html">Turning Footfall Into Action: The Urban–Rural FMCG Activation Playbook</a>
-              </h3>
+              <div class="blog-meta"><span>Brand Activation</span><span>6 Min Read</span></div>
+              <h3 class="blog-title"><a href="blog/fmcg-brand-activation-playbook.html">Turning Footfall Into Action: The Urban–Rural FMCG Activation Playbook</a></h3>
               <span class="blog-read-more">Read Article &rarr;</span>
             </div>
           </article>
@@ -746,13 +654,13 @@
       </div>
     </section>
 
-    <!-- FAQs -->
-    <section id="faq" class="section faq-section" aria-labelledby="faq-heading">
+    <!-- 9. FAQs (Black #000) -->
+    <section id="faq" class="section band-dark" aria-labelledby="faq-heading">
       <div class="container faq-container">
-        <div class="faq-header scroll-reveal">
+        <div class="faq-header">
           <div>
             <p class="mono-kicker">FREQUENTLY ASKED QUESTIONS</p>
-            <h2 id="faq-heading" class="section-title">Everything you need to know.</h2>
+            <h2 id="faq-heading" class="section-title">Everything you <span class="hl-yellow">need to know.</span></h2>
           </div>
           <button type="button" class="btn btn-secondary faq-toggle-all" commandfor="faq-accordion" command="--toggle-all" aria-expanded="false">
             <span class="expand">Expand all</span>
@@ -793,14 +701,12 @@
       </div>
     </section>
 
-    <!-- Contact / Project Brief with Exact Meerut Head Office Details -->
-    <section id="contact" class="section contact-section" aria-labelledby="contact-heading">
+    <!-- 10. Electric Yellow Contact & Meerut Head Office Band (#FFE607) -->
+    <section id="contact" class="section band-yellow" aria-labelledby="contact-heading">
       <div class="container contact-grid">
-        <div class="contact-info scroll-reveal">
-          <p class="mono-kicker mono-kicker--light">GET IN TOUCH</p>
-          <h2 id="contact-heading" class="section-title">
-            Let's create your next story.
-          </h2>
+        <div>
+          <p class="mono-kicker">GET IN TOUCH</p>
+          <h2 id="contact-heading" class="section-title">Let's create your <span class="hl-black-box">next story.</span></h2>
 
           <div class="office-details">
             <div class="office-item">
@@ -817,22 +723,19 @@
             </div>
           </div>
 
-          <div class="social-block">
-            <span class="mono-label">SOCIAL &amp; FIELD REELS</span>
-            <ul class="social-links">
-              <li><a href="https://youtube.com/@luckycreativearts1?si=ahvsuvGjvzwmm_R2" target="_blank" rel="noopener noreferrer">YouTube &nearr;</a></li>
-              <li><a href="https://www.instagram.com/luckycreativearts_?jplx=MWxxanJkeGJ1ODZ4MA==" target="_blank" rel="noopener noreferrer">Instagram &nearr;</a></li>
-              <li><a href="https://www.facebook.com/share/1AJqQ3yVms/" target="_blank" rel="noopener noreferrer">Facebook &nearr;</a></li>
-              <li><a href="https://www.linkedin.com/company/lucky-creative-arts/" target="_blank" rel="noopener noreferrer">LinkedIn &nearr;</a></li>
-              <li><a href="https://www.facebook.com/share/v/1DmXU3VVnw/" target="_blank" rel="noopener noreferrer">FB Reel 1 &nearr;</a></li>
-              <li><a href="https://www.facebook.com/share/v/1F7t9Mevxe/" target="_blank" rel="noopener noreferrer">FB Reel 2 &nearr;</a></li>
-              <li><a href="https://www.facebook.com/share/v/1EayYgWaNy/" target="_blank" rel="noopener noreferrer">FB Reel 3 &nearr;</a></li>
-              <li><a href="https://www.facebook.com/share/v/1HKVExMyND/" target="_blank" rel="noopener noreferrer">FB Reel 4 &nearr;</a></li>
-            </ul>
-          </div>
+          <ul class="social-links">
+            <li><a href="https://youtube.com/@luckycreativearts1?si=ahvsuvGjvzwmm_R2" target="_blank" rel="noopener noreferrer">YouTube &nearr;</a></li>
+            <li><a href="https://www.instagram.com/luckycreativearts_?jplx=MWxxanJkeGJ1ODZ4MA==" target="_blank" rel="noopener noreferrer">Instagram &nearr;</a></li>
+            <li><a href="https://www.facebook.com/share/1AJqQ3yVms/" target="_blank" rel="noopener noreferrer">Facebook &nearr;</a></li>
+            <li><a href="https://www.linkedin.com/company/lucky-creative-arts/" target="_blank" rel="noopener noreferrer">LinkedIn &nearr;</a></li>
+            <li><a href="https://www.facebook.com/share/v/1DmXU3VVnw/" target="_blank" rel="noopener noreferrer">FB Reel 1 &nearr;</a></li>
+            <li><a href="https://www.facebook.com/share/v/1F7t9Mevxe/" target="_blank" rel="noopener noreferrer">FB Reel 2 &nearr;</a></li>
+            <li><a href="https://www.facebook.com/share/v/1EayYgWaNy/" target="_blank" rel="noopener noreferrer">FB Reel 3 &nearr;</a></li>
+            <li><a href="https://www.facebook.com/share/v/1HKVExMyND/" target="_blank" rel="noopener noreferrer">FB Reel 4 &nearr;</a></li>
+          </ul>
         </div>
 
-        <form id="brief-form" class="brief-form scroll-reveal" action="#contact" method="POST" aria-labelledby="form-heading" novalidate>
+        <form id="brief-form" class="brief-form" action="#contact" method="POST" aria-labelledby="form-heading" novalidate>
           <h3 id="form-heading" class="form-title">Send a Project Brief</h3>
 
           <div class="field">
@@ -886,33 +789,23 @@
   <dialog id="photo-dialog" class="media-dialog" aria-labelledby="photo-dialog-title">
     <div class="dialog-bar">
       <h2 id="photo-dialog-title" class="dialog-title">Campaign Photo</h2>
-      <form method="dialog">
-        <button type="submit" class="dialog-close">Close [ESC]</button>
-      </form>
+      <form method="dialog"><button type="submit" class="dialog-close">Close [ESC]</button></form>
     </div>
-    <div class="dialog-stage">
-      <img id="photo-dialog-img" src="" alt="">
-    </div>
+    <div class="dialog-stage"><img id="photo-dialog-img" src="" alt=""></div>
   </dialog>
 
   <dialog id="video-dialog" class="media-dialog" aria-labelledby="video-dialog-title">
     <div class="dialog-bar">
       <h2 id="video-dialog-title" class="dialog-title">YouTube Player</h2>
-      <form method="dialog">
-        <button type="submit" class="dialog-close">Close [ESC]</button>
-      </form>
+      <form method="dialog"><button type="submit" class="dialog-close">Close [ESC]</button></form>
     </div>
-    <div class="dialog-stage">
-      <iframe id="video-dialog-frame" src="" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-    </div>
+    <div class="dialog-stage"><iframe id="video-dialog-frame" src="" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
   </dialog>
 
   <dialog id="showreel-dialog" class="media-dialog" aria-labelledby="showreel-dialog-title">
     <div class="dialog-bar">
       <h2 id="showreel-dialog-title" class="dialog-title">Lucky Creative Arts — Studio Showreel</h2>
-      <form method="dialog">
-        <button type="submit" class="dialog-close">Close [ESC]</button>
-      </form>
+      <form method="dialog"><button type="submit" class="dialog-close">Close [ESC]</button></form>
     </div>
     <div class="dialog-stage">
       <video id="showreel-modal-video" controls playsinline style="width:100%;max-height:78dvh;background:#000;display:block;">
@@ -939,6 +832,10 @@
     </div>
   </footer>
 
+  <!-- Libraries matching humourme.in: Lenis Smooth Scroll, Anime.js, Swiper v8 -->
+  <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.23/bundled/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/2.0.2/anime.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
   <script type="module" src="js/main.js"></script>
 </body>
 </html>
