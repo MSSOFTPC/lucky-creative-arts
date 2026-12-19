@@ -740,7 +740,7 @@ a {
   line-height: 1;
 }
 
-.metric-box span {
+.metric-box > span {
   font-family: var(--font-mono);
   font-size: 0.76rem;
   text-transform: uppercase;
