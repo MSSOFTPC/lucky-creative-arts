@@ -389,6 +389,13 @@ a {
    Fast Page-Load Curtain & Scroll Reveal States
    ========================================================================== */
 
+@keyframes curtain-slide-up {
+  to {
+    transform: translateY(-105%);
+    visibility: hidden;
+  }
+}
+
 .page-curtain {
   position: fixed;
   inset: 0;
@@ -399,6 +406,7 @@ a {
   place-items: center;
   pointer-events: none;
   transform: translateY(0);
+  animation: curtain-slide-up 0.65s var(--ease-snappy) 0.35s forwards;
 }
 
 .page-curtain-inner {
